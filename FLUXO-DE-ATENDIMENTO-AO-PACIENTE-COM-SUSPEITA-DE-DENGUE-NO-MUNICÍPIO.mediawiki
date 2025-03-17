@@ -1,6 +1,6 @@
 No ANEXO I encontra-se o Fluxograma de Classificação de Risco e Manejo do paciente com suspeita de dengue. Este documento fornece as informações para o manejo assistencial do paciente e complementará os Fluxos de Atendimento dispostos abaixo.
 
-{| class="wikitable" style="text-align:center;"
+{{Center|{| class="wikitable" style="text-align:center;"
 |-
 ! colspan="2" | FLUXO DE ATENDIMENTO PARA O PACIENTE SUSPEITO DE DENGUE A
 |-
@@ -127,4 +127,4 @@ No ANEXO I encontra-se o Fluxograma de Classificação de Risco e Manejo do paci
 | A vigilância epidemiológica do município irá<br />inserir o paciente em uma planilha de<br />monitoramento dos casos suspeitos. O paciente<br />será monitorado pela UBS e reavaliado, se<br />necessário.
 |}
 
-Fluxograma (DIVE): https://github.com/user-attachments/assets/2f7af96c-a704-4ea8-a80c-089f615ea340
+Fluxograma (DIVE): https://github.com/user-attachments/assets/2f7af96c-a704-4ea8-a80c-089f615ea340}}
