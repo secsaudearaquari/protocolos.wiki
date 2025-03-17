@@ -5,7 +5,7 @@ No ANEXO I encontra-se o Fluxograma de Classificação de Risco e Manejo do paci
 ! colspan="2" | FLUXO DE ATENDIMENTO PARA O PACIENTE SUSPEITO DE DENGUE A
 |-
 | UNIDADE DE SAÚDE
-| [[PRONTO ATENDIMENTO]]
+| [[PRONTO-ATENDIMENTO-ACI-FERREIRA-DE-OLIVEIRA|PRONTO ATENDIMENTO]]
 |-
 | Quando verificado suspeita de dengue no<br />acolhimento do paciente, o mesmo é referenciado<br />para atendimento com o médico ou enfermeiro da<br />unidade.
 | Quando verificado suspeita de dengue no<br />acolhimento do paciente, o mesmo é<br />referenciado para o atendimento.
