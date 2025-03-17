@@ -1,4 +1,4 @@
 Bem-vindo à Wiki da SMS de Araquari.
 <br><br>
 Últimas páginas:<br><br>
-[[FLUXO-DE-ATENDIMENTO-AO-PACIENTE-COM-SUSPEITA-DE-DENGUE-NO-MUNICÍPIO|Fluxo de Atendimento ao Paciente com Suspeita de Dengue no Município]]
+. [[FLUXO-DE-ATENDIMENTO-AO-PACIENTE-COM-SUSPEITA-DE-DENGUE-NO-MUNICÍPIO|Fluxo de Atendimento ao Paciente com Suspeita de Dengue no Município]]
