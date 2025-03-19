@@ -1,4 +1,5 @@
 Bem-vindo à Wiki da SMS de Araquari.
-<br><br>
-Últimas páginas:<br><br>
+<br/><br/>
+Últimas páginas:<br/><br/> 
+. [[PROTOCOLO-DE-ATENDIMENTO-AMBULATORIAL-(FONOAUDIOLOGIA,-PSICOLOGIA,-TERAPIA-OCUPACIONAL-E-NUTRICIONISTA)|Protocolo de Atendimento Ambulatorial (Fonoaudiologia, Psicologia, Terapia Ocupacional e Nutricionista)]]<br/>
 . [[FLUXO-DE-ATENDIMENTO-AO-PACIENTE-COM-SUSPEITA-DE-DENGUE-NO-MUNICÍPIO|Fluxo de Atendimento ao Paciente com Suspeita de Dengue no Município]]
