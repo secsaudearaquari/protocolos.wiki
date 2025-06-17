@@ -1,0 +1,102 @@
+<b>FÓRMULA LÁCTEA ADEQUADA PARA IDADE VIA ORAL OU SONDA PARA LACTENTES ATÉ 1 ANO</b>
+
+As fórmulas lácteas de partida e seguimento serão fornecidas para lactentes de 0 a 12 meses, que não estejam sendo amamentados, de acordo com os critérios do protocolo, e que não apresentam patologias específicas para outra indicação.
+
+<b>FÓRMULA E QUANTIDADE PADRONIZADA</b>
+
+{| class="wikitable" style="text-align:center;"
+|-
+! DENOMINAÇÃO
+! QUANTIDADE DE LATAS POR MÊS
+|-
+| Fórmula Infantil de Partida
+| 10 latas de 400g ou 5 latas de 800g
+|-
+| Fórmula Infantil de Seguimento
+| 5 latas de 400g ou 3 latas de 800g
+|}
+
+Em casos específicos e de acordo com o critério do médico especialista, de preferência o gastroenterologista pediátrico, poderá ser estendida a oferta de fórmula infantil por um período de até 36 meses, conforme opção abaixo.
+
+{| class="wikitable" style="text-align:center;"
+|-
+! DENOMINAÇÃO
+! QUANTIDADE DE LATAS POR MÊS
+|-
+| Fórmula Infantil de Primeira Infância
+| 5 latas de 400g ou 3 latas de 800g
+|}
+
+<b>CRITÉRIOS PARA FORNECIMENTO</b>
+
+. Lactentes cujas mães foram a óbito;<br/>
+. Lactentes cujas mães são portadoras de HIV;<br/>
+. Impossibilidade de amamentação por neoplasia materna em tratamento ou outra patologia materna;<br/>
+. Lactentes com desnutrição, em peso abaixo do percentil 3;<br/>
+. Lactentes que apresentam alguma patologia que dificulte a alimentação via oral, necessitando o uso de sondas.<br/>
+
+<b>FÓRMULA LÁCTEA ESPECIAL VIA ORAL OU SONDA PARA LACTENTES ATÉ 1 ANO</b>
+
+As fórmulas lácteas especiais serão fornecidas lactentes de 0 a 12 meses, que não estejam sendo amamentados, de acordo com os critérios do protocolo, e que apresentam patologias específicas para indicação
+
+<b>FÓRMULA E QUANTIDADE PADRONIZADA</b>
+
+{| class="wikitable" 
+|- style="text-align:center;"
+! rowspan="2" | DENOMINAÇÃO
+! colspan="2" | QUANTIDADE DE LATAS POR MÊS
+|- style="text-align:center;"
+| Até 6 meses
+| style="text-align:left;" | De 6 meses à 12 meses
+|-
+| Fórmula Infantil Espessada
+| 10 latas de 400g ou 5 latas de 800g<br />
+| 5 latas de 400g ou 3 latas de 800g
+|-
+| Fórmula Infantil Hidrolisada
+| 10 latas de 400g ou 5 latas de 800g
+| 5 latas de 400g ou 3 latas de 800g
+|-
+| Fórmula Infantil de Aminoácidos
+| 10 latas de 400g ou 5 latas de 800g
+| 5 latas de 400g ou 3 latas de 800g
+|}
+
+Em casos específicos e de acordo com o critério do médico especialista, de preferência o gastroenterologista pediátrico, poderá ser estendida a oferta de fórmula infantil por um período de até 36 meses.
+
+{| class="wikitable" style="text-align:center;"
+|-
+! PARA CASOS ESPECÍFICOS
+! colspan="2" | QUANTIDADE DE LATAS POR MÊS
+|- style="text-align:left;"
+| 1 ANO ATÉ 36 MESES
+| 10 latas de 400g ou 5 latas de 800g
+| 10 latas de 400g ou 5 latas de 800g<br />alimentação exclusivamente de fórmula.
+|}
+
+<b>CRITÉRIOS PARA FORNECIMENTO</b>
+
+. Lactentes que apresentam refluxo;<br/>
+. Lactentes com diagnóstico de alergia a proteína ao leite de vaca (APLV), que necessitam do uso de fórmula para alimentação, após tentativa materna de dieta de exclusão;<br/>
+. Lactentes que apresentam alguma patologia que dificulte a alimentação via oral, necessitando o uso de sondas.<br/>
+
+<b>DOCUMENTOS OBRIGATÓRIOS</b>
+
+Para abertura do processo, o responsável dever comparecer a Farmácia Central, apresentando os seguintes documentos:<br/><br/>
+. Formulários de solicitação/renovação de Fórmulas Infantis da Secretaria Municipal de Saúde de Araquari (Anexo 1);<br/>
+.  Receita médica com o nome genérico da fórmula infantil;<br/>
+.  Cópia da Certidão de Nascimento, Cartão Nacional do SUS, comprovante de residência, identidade e CPF da mãe/responsável.<br/>
+
+<b>CRITÉRIO DE EXCLUSÃO</b>
+
+Casos de pacientes em vulnerabilidade social que não se enquadram nos critérios clínicos definidos neste protocolo devem ser encaminhados para a  Secretaria de Assistência Social para cadastro nos programas do governo.
+
+<b>FLUXO</b>
+
+A criança com indicação de fórmula infantil deverá ter acompanhamento médico/enfermeiro na sua Unidade Básica de Saúde/Estratégia de Saúde da Família ou ainda com o pediatra. O responsável deve ser encaminhado para a Farmácia Central, apresentando o Formulário de solicitação/renovação de Fórmulas Infantis da Secretaria Municipal de Saúde de Araquari preenchido e prescrição médica, para abertura do processo de fórmula infantil. O recebimento da fórmula infantil será mensal, e a renovação do processo será trimestralmente. A retirada da fórmula infantil deve ser de responsabilidade do responsável.
+
+<img src="https://github.com/user-attachments/assets/a0a9d45a-f227-46e0-80eb-93ab6ae9cf4d"/>
+
+<b>ANEXO 1 – FORMULÁRIO DE SOLICITAÇÃO/RENOVAÇÃO DE FÓRMULAS INFANTIS</b>
+
+<img src=https://github.com/user-attachments/assets/a6944762-f4c7-4626-ada0-120fd5d23467>
