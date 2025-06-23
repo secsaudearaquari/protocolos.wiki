@@ -235,3 +235,5 @@ VIII – cumprir e fazer cumprir as disposições deste regimento e as demais no
 **Art. 30** – Os casos omissos serão resolvidos pela Comissão de Ética do Coren-SC e, em caso de dúvidas ou divergências, serão encaminhados para decisão pelo Plenário do Coren/SC. 
 
 **Art. 31** – Este Regimento Interno se baseia nas orientações do Modelo de Regimento Interno aprovado pela Decisão Coren/SC nº 036/2022, de 23 de agosto de 2022.
+
+Download: https://github.com/user-attachments/files/20869395/REGIMENTO.INTERNO.DA.COMISSAO.DE.ETICA.DE.ENFERMAGEM.CEE.A.SECRETARIA.MUNICIPAL.DE.SAUDE.DE.ARAQUARI.pdf
