@@ -1,0 +1,188 @@
+**INTRODUÇÃO**
+
+O presente protocolo dispõe sobre as normas técnicas e administrativas pertinentes à prescrição e fornecimento de fórmulas infantis, no âmbito das unidades básicas de saúde do Município de Araquari, e tem como finalidade a padronização de normas e condutas.
+
+Os produtos disponibilizados para dispensação, registrados e aprovados pela Agência Nacional de Vigilância Sanitária (ANVISA), são adquiridos pela Secretaria Municipal de Saúde por meio de licitação pública.
+
+
+Dessa forma, esse protocolo representa um avanço no atendimento aos pacientes lactentes residentes em Araquari que possuem necessidades especiais pertinentes à alimentação, cuja finalidade é melhorar a situação de saúde e qualidade de vida.
+
+**CRITÉRIOS PARA FORNECIMENTO DE FÓRMULA INFANTIL ADEQUADA**
+
+**1. NORMATIZAÇÃO PARA OFERTA DE LEITES ESPECIAIS**
+
+O objetivo deste protocolo é subsidiar o fornecimento de fórmula infantil adequada para idade, conforme preconizado pelo Ministério de Saúde para crianças até 1 ano de idade, nas seguintes circunstâncias.
+
+**1.1 Critérios de Inclusão**
+
+. Lactentes cujas mães foram a óbito;<br/>
+. Lactentes cujas mães são portadoras de HIV;<br/>
+. Impossibilidade de amamentação por neoplasia materna em tratamento ou outra patologia materna que impossibilite a amamentação;<br/>
+. Lactentes com diagnóstico de alergia a proteína ao leite de vaca (APLV), que necessitam do uso de fórmula para alimentação, após tentativa materna de dieta de exclusão;<br/>
+. Lactentes com desnutrição, em peso abaixo do percentil 3;<br/>
+. Lactentes que apresentam alguma patologia que dificulte a alimentação via oral, necessitando o uso de sondas;<br/>
+. Lactentes que apresentem dificuldade de deglutição ou refluxo gastroesofágico.
+
+Em casos específicos e de acordo com o critério do médico especialista, de preferência o gastroenterologista pediátrico, poderá ser estendida a oferta de fórmula infantil por um período de até 36 meses, de acordo com a especificação da fórmula, quando justificada a necessidade com a apresentação de laudo médico, em casos de de APLV, desnutrição ou uso de sonda.
+
+**1.2 Critério de Exclusão**
+
+. Casos de pacientes em vulnerabilidade social que não se enquadram nos critérios clínicos definidos neste protocolo devem ser encaminhados para a Secretaria de Assistência Social para cadastro nos programas do governo.
+
+**1.3 Prescrição Médica**
+
+Na receita médica deve constar a denominação da fórmula infantil prescrita e não o nome comercial do produto (Anexo 3), pois a aquisição de fórmulas pela Secretaria Municipal de Saúde é feita através de licitação pública. A definição da quantidade de latas a ser fornecida deve ser de acordo com a idade da criança em meses e suas respectivas necessidades calóricas, baseados nos Dez passos para uma alimentação saudável/Guia alimentar para crianças brasileiras menores de dois anos do Ministério da Saúde (2019).
+
+A prescrição da fórmula infantil deve ser realizada pelo médico pediatra, gastroenterologista ou imunologista. Em casos de mãe a óbito e com HIV e ou lactentes com desnutrição, o médico da Unidade Básica de Saúde/Estratégia de Saúde da Família pode solicitar as fórmulas já desde a primeira consulta/prescrição para não tardar no início do uso das fórmulas e expor a criança a riscos. A renovação nestes casos deverá ser realizada pelo médico especialista.
+
+**1.4 Cadastro**
+
+Para abertura do processo, o responsável deverá comparecer a Farmácia Central, apresentando os seguintes documentos:
+
+. Formulários de solicitação/renovação de Fórmulas Infantis da Secretaria Municipal de Saúde de Araquari (Anexo 1);
+. Receita médica com o nome genérico da fórmula infantil;
+. Cópia da Certidão de Nascimento, Cartão Nacional do SUS, comprovante de residência, identidade e CPF da mãe/responsável.
+
+**1.5 Avaliação**
+
+A avaliação do processo pode ser feita por farmacêutico, médico ou nutricionista, de acordo com os critérios de inclusão e critério de exclusão.
+
+**1.6 Para o Recebimento Mensal**
+
+Em todos os casos é necessário que o lactente esteja em acompanhamento trimestral pelo médico da Unidade Básica de Saúde/Estratégia de Saúde da Família, enfermeira ou pediatra, com o objetivo de monitorar o controle com curvas de peso mensais; a carteira de vacinas atualizada e evolução clínica da criança, preenchidos na Caderneta de Saúde da Criança.
+
+O Formulário de solicitação/renovação de Fórmulas Infantis da Secretaria Municipal de Saúde de Araquari (Anexo 1) deve estar vigente e a Ficha de controle de dispensação de Fórmula Infantil (Anexo 2) deve ser assinada.
+
+**1.7 Para Renovação**
+
+Para renovação o paciente deve ser reavaliado a cada três meses, apresentando na Farmácia Central o Formulário de solicitação/renovação de Fórmulas Infantis da Secretaria Municipal de Saúde de Araquari preenchido pelo médico e receita renovada.
+
+**2. FÓRMULAS INFANTIS PADRONIZADAS**
+
+{| class="wikitable" style="text-align:center;"
+|-
+! DENOMINAÇÃO
+! INDICAÇÃO
+! NOMES COMERCIAIS
+|-
+| Fórmula Infantil de Partida
+| Lactentes de 0 a 6 meses,<br />que não estejam sendo<br />amamentados, de acordo com os<br />critérios do protocolo, e que não<br />apresentam patologias<br />específicas para outra indicação.
+| Nan 1<br />Nestogeno 1<br />Aptamil 1<br />Milupa 1<br />Similac 1<br />
+|-
+| Fórmula Infantil de Seguimento
+| Lactentes de 6 meses a 1<br />ano de idade que não estejam<br />sendo amamentados de acordo<br />com os critérios do protocolo, e que<br />não apresentam patologias<br />específicas para outra indicação
+| Nan 2<br />Nestogeno 2<br />Aptamil 2<br />Milupa 2<br />Similac 2
+|-
+| Fórmula Infantil de Aminoácidos
+| Lactentes de 0 a 12 meses<br />que não estejam sendo<br />amamentados e que apresentem<br />alergia à proteína do leite de vaca,<br />a soja, hidrolisados e múltiplas<br />proteínas, e síndrome do intestino<br />curto e outros distúrbios<br />absortivos.<br />
+| AlphaPRO<br />Neocate<br />
+|-
+| Fórmula Infantil Espessada
+| Lactentes de 0 a 36 meses<br />que não estejam sendo<br />amamentados, de acordo com os<br />critérios do protocolo e<br />apresentem regurgitação e/ou<br />refluxo gastroesofágico.
+| Nan EspessAR<br />Aptamil AR
+|-
+| Fórmula Infantil Hidrolisada
+| Lactentes de 0 a 36 meses<br />que não estejam sendo<br />amamentados, e que apresentem<br />alergia à proteína do leite de vaca<br />e soja, distúrbios absortivos leves.
+| Pregomin pepti<br />Alfaré
+|-
+| Fórmula Infantil de Primeira Infância
+| Lactentes de 12 a 36 meses que<br />não estejam sendo amamentados,<br />de acordo com os critérios do<br />protocolo, e que apresentem<br />justificativa para estender a oferta<br />de fórmula infantil após 1 ano.
+| Nanlac<br />Nestonutri<br />Aptanutri
+|}
+
+<b>3. REFEIÇÕES DIÁRIAS COM FÓRMULA INFANTIL E QUANTITATIVOS PARA DISPENSAÇÃO MENSAL</b>
+
+<b>3.1 Média do número de refeições diárias com fórmula infantil, de acordo com o Doze passos para uma alimentação saudável/Guia alimentar para
+menores de dois anos (2019).</b>
+
+{| class="wikitable" style="text-align:center;"
+|-
+! Idade
+! Número de refeições com<br />fórmula/dia
+|-
+| Até 30 dias de<br />vida
+| 8 (60ml)<br />
+|-
+| 30 a 60 dias
+| 8 (120ml)<br />
+|-
+| 2 a 3 meses
+| 6 (150ml)<br />
+|-
+| 3 a 4 meses
+| 5 (180ml)<br />
+|-
+| 4 a 6 meses
+| 5 (180ml)<br />
+|-
+| 6 a 7 meses
+| 4 (180ml)<br />
+|-
+| 7 a 8 meses
+| 3 (180ml)
+|-
+| 9 a 12 meses
+| 2 (180ml)
+|-
+| Após 12 meses
+| 2 (200ml)
+|}
+
+<b>3.2 Padronização do quantitativo a ser dispensado mensalmente, de acordo com a média de consumo ao longo do período</b>
+
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Idade
+! Quantidade dispensada<br />(lata 400g)<br />
+! Quantidade dispensada<br />(lata 800g)
+|-
+| De 0 a 5 meses
+| 10 latas
+| 5 latas
+|-
+| De 6 meses a 1 ano
+| 5 latas
+| 3 latas
+|-
+| Após 12 meses
+| 5 latas
+| 3 latas
+|}
+
+Os números de refeições e volume baseiam-se nos Doze passos para uma alimentação saudável/Guia alimentar para menores de dois anos (2019). Dessa forma, será padronizado o quantitativo para dispensação de fórmula infantil para crianças de 0 a 5 meses completos de 10 latas de 400 gramas ou 5 latas de 800
+gramas mensais, de 6 meses a 1 ano de idade de 5 latas de 400 gramas ou 3 latas de 800 gramas mensais e após 1 ano de 5 latas de 400 gramas ou 3 latas
+de 800 gramas, limitando-se até 10 latas de 400 gramas ou 5 latas de 800 gramas, caso o lactente se alimente exclusivamente de fórmula.
+
+<b>4. FLUXOGRAMA PARA CASOS DE INDICAÇÃO DE FÓRMULA INFANTIL</b>
+
+A criança com indicação de fórmula infantil deverá ter acompanhamento médico/enfermeiro na sua Unidade Básica de Saúde/Estratégia de Saúde da Família ou ainda com o pediatra. O responsável deve ser encaminhado para a Farmácia Central, apresentando o Formulário de solicitação/renovação de Fórmulas Infantis da Secretaria Municipal de Saúde de Araquari preenchido e prescrição médica, para abertura do processo de fórmula infantil. O recebimento da fórmula infantil será mensal, e a renovação do processo será trimestralmente. A retirada da fórmula infantil deve ser de responsabilidade do responsável.
+
+<img src="https://github.com/user-attachments/assets/a0a9d45a-f227-46e0-80eb-93ab6ae9cf4d"/>
+
+Araquari, 2024
+
+<b>Prefeito</b>: Clenilton Carlos Pereira<br/>
+<b>Secretário de Saúde</b>: Valmir José Santhiago Junior<br/>
+<b>Secretário Adjunto de Saúde</b>: Jackson Brasil<br/>
+<b>Elaboração 2017</b>:<br/>
+Maíra L. Pires Toazza – Farmacêutica<br/>
+Patricia Mary Acosta – Farmacêutica<br/>
+Natasha Andrade de Marichal – Enfermeira<br/>
+Viviane Tonon – Nutricionista<br/>
+<b>Colaboração</b><br/>
+Glauber Sebold Borba Coelho – Médico Pediatra<br/>
+<b>Atualização 2024</b>:<br/>
+Maíra L. Pires Toazza – Farmacêutica<br/>
+Joesa Rosa da Silveira – Farmacêutica<br/>
+Viviane Tonon – Nutricionista<br/>
+Mariana P. Moraes - Médica Pediatra
+
+<b>ANEXO 1 – FORMULÁRIO DE SOLICITAÇÃO/RENOVAÇÃO DE FÓRMULAS INFANTIS</b>
+
+<img src=https://github.com/user-attachments/assets/a6944762-f4c7-4626-ada0-120fd5d23467>
+
+<b>ANEXO 2 – FICHA DE CADASTRO E CONTROLE DE DISPENSAÇÃO DE FÓRMULA INFANTIL</b>
+
+<img src=https://github.com/user-attachments/assets/1f3c74e7-e95c-4a8e-b0b9-2665f23669a0/>
+
+Download: https://github.com/user-attachments/files/20869741/PROTOCOLO.DE.FORNECIMENTO.DE.FORMULAS.INFANTIS.pdf
