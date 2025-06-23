@@ -151,3 +151,15 @@ b) Adicionar a unidade de saude vinculada, nome do local, classificar com o tipo
 **REFERENCIAS BIBLIOGRÁFICAS**
 
 Brasil. Ministério da Saúde. Caderno do gestor do PSE [recurso eletrônico] / Ministério da Saúde, Ministério da Educação. – Brasília: Ministério da Saúde, 2022.
+
+1ª Edição
+
+Araquari, 2024
+
+**Prefeito**: Clenilton Carlos Pereira<br/>
+**Secretário Municipal de Saúde**: Valmir José Santhiago Junior<br/>
+**Secretário Adjunto Municipal de Saúde**: Jackson Brasil<br/>
+**Diretora de Atenção Básica**: Stefany Aniele Xavier da Glória<br/>
+**Elaboração**: Viviane Tonon (Coordenadora de Estratégias e Programas de APS)<br/>
+
+Download: https://github.com/user-attachments/files/20869216/PROGRAMA.SAUDE.NA.ESCOLA.PROTOCOLO.DE.LANCAMENTO.DAS.ATIVIDADES.NO.SISTEMA.DE.SAUDE.pdf
