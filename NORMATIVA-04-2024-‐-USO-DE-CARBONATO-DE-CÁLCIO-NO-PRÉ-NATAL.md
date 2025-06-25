@@ -32,8 +32,8 @@ ingestão do suplemento em associação com alimentos ricos em fitatos, oxalatos
 **Referências**
 
 BRASIL. Ministério da Saúde. Portaria GM/MS nº 5.350, de 12 de setembro de 2024. Altera a Portaria de Consolidação GM/MS nº 3, de 28 de setembro de
-2017, para dispor sobre a Rede Alyne. Ministério da Saúde. Gabinete do Ministro. 2024. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt5350 de 13 de setembro 2024.html
+2017, para dispor sobre a Rede Alyne. Ministério da Saúde. Gabinete do Ministro. 2024. Disponível em: [https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt5350 de 13 de setembro 2024.html](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt5350 de 13 de setembro 2024.html)
 
-BRASIL. Ministério da Saúde. NOTA TÉCNICA CONJUNTA Nº 251/2024-COEMM/CGESMU/DGCI/SAPS/MS E CGAN/DEPPROS/SAPS/MS. Atualizada em 14 de fevereiro de 2025. Ministério da Saúde. Gabinete do Ministro. 2024. Disponível em: https://www.gov.br/saude/pt-br/centrais-deconteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf
+BRASIL. Ministério da Saúde. NOTA TÉCNICA CONJUNTA Nº 251/2024-COEMM/CGESMU/DGCI/SAPS/MS E CGAN/DEPPROS/SAPS/MS. Atualizada em 14 de fevereiro de 2025. Ministério da Saúde. Gabinete do Ministro. 2024. Disponível em: [https://www.gov.br/saude/pt-br/centrais-deconteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf](https://www.gov.br/saude/pt-br/centrais-deconteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf)
 
 Download: https://github.com/user-attachments/files/20902989/Normativa.04.2024.-.Uso.de.Carbonato.de.Calcio.no.Pre.Natal.pdf
