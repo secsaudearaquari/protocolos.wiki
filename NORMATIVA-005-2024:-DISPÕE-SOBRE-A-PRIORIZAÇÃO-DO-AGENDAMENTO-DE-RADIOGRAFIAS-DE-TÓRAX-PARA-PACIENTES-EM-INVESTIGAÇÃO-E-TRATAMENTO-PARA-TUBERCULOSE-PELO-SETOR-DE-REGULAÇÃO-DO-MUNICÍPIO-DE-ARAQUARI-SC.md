@@ -55,3 +55,5 @@ I. Esta normativa entra em vigor na data de sua publicação e deverá ser ampla
 
 **Diretor de Vigilância em Saúde**: Diogo Luiz Lopes<br/>
 **Secretário Municipal de Saúde**: Valmir José Santhiago Júnior
+
+Download: https://github.com/user-attachments/files/20903175/IN.005.2024.-.NORMATIVA.005.2024.DISPOE.SOBRE.A.PRIORIZACAO.DO.AGENDAMENTO.DE.RADIOGRAFIAS.DE.TORAX.PARA.PACIENTES.EM.INVESTIGACAO.E.TRATAMENTO.PARA.TUBERCULOSE.PELO.SETOR.DE.REGULACAO.DO.MUNICIPIO.DE.ARAQUARI.SC.pdf
