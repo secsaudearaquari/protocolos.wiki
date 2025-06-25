@@ -65,7 +65,7 @@ Para a unidade de saúde Polo Base Araquari, serão recebidas as lâminas juntam
 
 6 INSTITUTO NACIONAL DE CÂNCER JOSÉ ALENCAR GOMES DA SILVA (INCA). Coordenação de Prevenção e Vigilância. Divisão de Detecção Precoce e Apoio à Organização de Rede. Diretrizes brasileiras para o rastreamento do câncer do colo do útero. 2. ed. rev. atual. Rio de Janeiro: INCA, 2016.
 
-7 ORGANIZAÇÃO PAN-AMERICANA DA SAÚDE. Controle integral do câncer do colo do útero: guia de práticas essenciais. Washington, DC: OPAS, 2016. Disponível em: [http://iris.paho.org/xmlui/bitstream/handle/123456789/31403/9789275718797- por.pdf?sequence=1&isAllowed=y](http://iris.paho.org/xmlui/bitstream/handle/123456789/31403/9789275718797- por.pdf?sequence=1&isAllowed=y). Acesso em: 04/05/2023.
+7 ORGANIZAÇÃO PAN-AMERICANA DA SAÚDE. Controle integral do câncer do colo do útero: guia de práticas essenciais. Washington, DC: OPAS, 2016. Disponível em: [https://iris.paho.org/xmlui/bitstream/handle/123456789/31403/9789275718797-%20por.pdf?sequence=1&isAllowed=y](https://iris.paho.org/xmlui/bitstream/handle/123456789/31403/9789275718797-%20por.pdf?sequence=1&isAllowed=y). Acesso em: 04/05/2023.
 
 ![Capturar](https://github.com/user-attachments/assets/aa927ad4-fbf9-4cb9-805c-006147ca0c32)
 
