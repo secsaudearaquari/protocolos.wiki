@@ -1,0 +1,209 @@
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! IDADE
+! PROFISSIONAL QUE ATENDE<br />
+|-
+| 1º SEMANA
+| ENFERMEIRA APS (TESTE DO PEZINHO)
+|-
+| 1º MÊS
+| MÉDICA (O) APS
+|-
+| 2º MÊS
+| ENFERMEIRA APS
+|-
+| 4º MÊS
+| MÉDICA (O) APS
+|-
+| 6º MÊS
+| ENFERMEIRA APS
+|-
+| 9º MÊS
+| MÉDICA (O) APS
+|-
+| 12º MÊS
+| ENFERMEIRA APS
+|-
+| 18º MÊS
+| MÉDICA (O) APS
+|-
+| 24º MÊS
+| ENFERMEIRA APS
+|-
+| A PARTIR DOS 2 ANOS, AS CONSULTAS DE<br />ROTINA DEVEM SER, NO MINIMO, ANUAIS<br />
+| MÉDICA (O) APS
+|-
+| colspan="2" | Algumas crianças necessitam de maior atenção e devem ser vistas com maior frequência.
+|}
+
+<b>O QUE AVALIAR EM TODAS AS CONSULTAS?</b>
+
+1- Anamnese geral:<br/>
+* Sinais e sintomas novos no período<br/>
+* Mudanças no ciclo de vida da família / relacionamentos interpessoais<br/>
+* Intercorrências no período: idas ao pronto-socorro, outros médicos ou outros profissionais;<br/>
+* Recordatório alimentar atual → preencher marcador na CELK<br/>
+* Hábito intestinal e urinário<br/>
+* Marcos do DNPM (anexo neste documento)<br/>
+2- Exame físico geral e especial para idade<br/>
+3- Anotar pontos na curva de crescimento: perímetro cefálico (até 2 anos), peso, estatura, IMC (a partir dos 3 anos), critérios de Tanner (assim que aparecimento de sinais de puberdade e/ou a partir dos 10 anos, o que ocorrer primeiro)<br/>
+* Colocar nos gráficos de crescimento da carteirinha<br/>
+* Na falta da carteirinha, pode-se usar gráficos disponíveis no site SBP: https://www.sbp.com.br/departamentos/endocrinologia/graficos-de-crescimento/
+* Lembrar de ocasiões especiais: crianças prematuras e gráfico específico para Sd Down<br/>
+4- Checar vacinação – orientar<br/>
+5- Orientar alimentação – entregar impresso específico na primeira consulta (anexos CELK)<br/>
+6- Orientar prevenção de acidentes – entregar impresso específico (anexo neste documento)<br/>
+7- Exames laboratoriais somente quando há fatores de risco ou indicação clínica:<br/><br/>
+
+{| class="wikitable" style="text-align:center;"
+|- style="font-weight:bold;"
+! Exame
+! Indicação
+! style="text-align:left;" | Conduta
+|-
+| Hemograma
+| Maiores de 24 meses E:<br />- dieta pobre em ferro<br />(vegetarianos, excesso de<br />laticíneos, baixa ingesta de<br />frutas e verduras)<br />- infecções freqüentes,<br />hemorragias freqüentes ou<br />profusas), cardiopatias<br />congênitas cianóticas, uso<br />prolongado de AINES e/ou<br />corticóides VO, fatores<br />ambientais (pobreza, acesso<br />limitado a alimenos.).
+| style="text-align:left;" | Sugere-se pesquisa anual neste<br />grupo até 5 anos<br />Orientar dieta rica em ferro<br />Tratar se for o caso
+|-
+| Perfil lipídico (colesterol total,<br />HDL, triglicerídeos, LDL)
+| . História familiar (pais e avós)<br />de doença cardiovascular<br />precoce (antes dos 55 anos em<br />homens e 65 anos em mulheres)<br />. Pais com colesterol > 240
+| style="text-align:left;" | . Rastreamento a partir dos 2<br />anos, a cada 3-5 anos<br />. Classificar de acordo da idade<br />e gênero (sendo anormal acima<br />do percentil 95 e limítrofe entre o<br />90 e o 95)
+|}
+
+<img src="https://github.com/user-attachments/assets/8266b4a5-2e07-48a7-9b82-ec81d22381af">
+
+<b>Teste do Reflexo Vermelho (TRV)</b>
+
+Na primeira consulta do recém-nascido na atenção básica aos 4, 6 e 12 meses e 1 vez ao ano até os 5 anos.<br/>
+Em caso de dúvida encaminhar ao oftalmologista com prioridade.<br/>
+Uso de <b>VITAMINAS</b> rotina nos primeiros anos de vida:<br/>
+- Adtil: 2 gotas ao dia até o 1 ano de vida<br/>
+3 gotas ao dia até o 2 anos de vida<br/>
+- Sulfato ferroso:<br/>
+
+<img src="https://github.com/user-attachments/assets/d6cf780b-36a7-401b-932c-10e408b02b07">
+
+<b>ALIMENTAÇÃO</b>
+
+- arquivo anexo no CELK<br/>
+- Medicações e aleitamento materno https://www.e-lactancia.org/
+
+{| class="wikitable" style="text-align:center;"
+|-
+! colspan="3" style="font-weight:bold;" | VOLUME E FREQUÊNCIA DA MAMADEIRA
+|- style="font-weight:bold;"
+| IDADE
+| VOLUME MÉDIO
+| NÚMERO DE MAMADAS
+|-
+| 1 sem – 1 mês
+| 60 a 120mL<br />
+| 6 a 8<br />
+|-
+| 1 a 2 meses<br />
+| 120 a 150mL<br />
+| 6 a 8<br />
+|-
+| 2 a 4 meses
+| 150 a 180mL
+| 5 a 6
+|-
+| 4 a 6 meses
+| 180 a 200mL
+| 5 a 6
+|-
+| > 6 meses
+| 200 a 250mL
+| 2 a 3
+|}
+
+{|
+|- style="font-weight:bold; text-align:center;"
+! colspan="2" | DESENVOLVIMENTO NEUROPSICOMOTOR
+|-
+| 1 mês<br /><br />Postura à barriga para cima, pernas e braços<br />fletidos, cabeça lateralizada<br />Observa um rosto<br />Reage ao som<br />Eleva a cabeça<br />Sorriso social quando estimulada<br />Abre as mãos<br />Emite sons<br />Movimenta ativamente os membros
+| 2 meses<br /><br />Sorriso social quando estimulada<br />Abre as mãos<br />Emite sons<br />Movimenta ativamente os membros<br />Segura objetos<br />Resposta ativa ao contato social
+|-
+| 3 meses<br /><br />Emite sons<br />Segura objetos<br />Resposta ativa ao contato social<br />De bruço levanta a cabeça, apoiando-se nos<br />antebraços
+| 4 meses<br /><br />Emite sons<br />Segura objetos<br />Resposta ativa ao contato social<br />De bruço levanta a cabeça, apoiando-se nos<br />antebraços<br />Busca ativa de objetos<br />Leva objetos à boca<br />Localiza o som<br />Rola<br />
+|-
+| 5 meses<br /><br />Busca ativa de objetos<br />Leva objetos à boca<br />Localiza o som<br />Rola<br />
+| 6 meses<br /><br />Busca ativa de objetos<br />Leva objetos à boca<br />Localiza o som<br />Rola<br />Brinca de esconder e achar<br />Transfere objetos de uma mão para outra<br />Duplica sílabas<br />Senta-se sem apoio<br />
+|-
+| 7 e 8 meses<br /><br />Brinca de esconder e achar<br />Transfere objetos de uma mão para outra<br />Duplica sílabas<br />Senta-se sem apoio
+| 9 meses<br /><br />Brinca de esconder e achar<br />Transfere objetos de uma mão para outra<br />Duplica sílabas<br />Senta-se sem apoio<br />Imita gestos<br />Faz pinça<br />Anda com apoio
+|-
+| 10 e 11 meses<br /><br />Imita gestos<br />Faz pinça<br />Anda com apoio
+| 12 meses<br /><br />Imita gestos<br />Faz pinça<br />Anda com apoio<br />Mostra o que quer<br />Coloca blocos na caneca<br />Fala uma palavra<br />Anda sem apoio
+|-
+| 13 e 14 meses<br /><br />Mostra o que quer<br />Coloca blocos na caneca<br />Fala uma palavra<br />Anda sem apoio
+| 18 meses<br /><br />Usa colher ou garfo<br />Constrói torre de 2 ou 3 cubos<br />Fala 3 palavras<br />Anda para trás<br />Tira roupa<br />Aponta 2 figuras<br />Chuta a bola
+|-
+| 19 a 23 meses<br /><br />Tira roupa<br />Aponta 2 figuras<br />Chuta a bola<br />Constrói torre de 3 cubos
+| 24 meses<br /><br />Tira roupa<br />Aponta 2 figuras<br />Chuta a bola<br />Constrói torre de 6 cubos<br />Veste-se com supervisão<br />Fala frases de 2 palavras<br />Pula com ambos os pés
+|-
+| 25 a 29 meses<br /><br />Constrói torre de 6 cubos<br />Veste-se com supervisão<br />Fala frases de 2 palavras<br />Pula com ambos os pés<br />Brinca com outras crianças<br />Desenha linha vertical<br />Reconhece 2 ações<br />Arremessa a bola
+| 31 a 36 meses<br /><br />Brinca com outras crianças<br />Desenha linha vertical<br />Reconhece 2 ações<br />Arremessa a bola
+|-
+| 4 anos<br /><br />Gosta de fazer coisas novas<br />Brinca de “mamãe” e “papai”<br />Está cada vez mais criativo com brincadeiras de<br />faz de conta<br />Prefere brincar com outras crianças do que<br />sozinho<br />Coopera com outras crianças<br />Com freqüência não consegue separar o real do<br />imaginário<br />Fala sobre o que gosta e no que está interessado<br />Sabe algumas regras básicas de gramática, como<br />uso correto de “ele” e “ela”<br />Canta uma música ou recita um poema de cabeça,<br />como ”A dona aranha” ou “As rodas do ônibus”<br />Conta histórias<br />Consegue dizer seu nome e sobrenome<br />Fala os nomes de cores e alguns números<br />Entende a idéia de contar<br />Começa a entender o tempo<br />Lembra-se de partes de uma história<br />Entende a idéia de “igual” e “diferente”<br />Desenha uma pessoa com 2 a 4 partes do corpo<br />Usa tesouras<br />Começa a copiar algumas letras de forma<br />Brinca de jogos de tabuleiro ou de cartas<br />Diz a você o que acha que vai acontecer em<br />seguida em um livro<br />Pula e fica sobre um pé só por até 2 segundos<br />Consegue pegar uma bola quicando na maior<br />parte das vezes<br />Coloca líquidos [em um copo], corta com<br />supervisão
+| 5 e 6 anos<br /><br />Quer agradar os amigos<br />Quer ser como os amigos<br />Mais propenso a cumprir as regras<br />Gosta de cantar, dançar e atuar<br />Consegue separar o real do imaginário<br />Mostra mais independência<br />Às vezes é exigente e às vezes bastante<br />cooperativo<br />Fala com clareza<br />Conta uma história simples usando frases<br />completas<br />Usa o tempo futuro, por exemplo, “A vovó vai<br />chegar”<br />Diz o nome e o endereço<br />Conta 10 ou mais coisas<br />Consegue desenhar uma pessoa com pelo menos<br />6 partes do corpo<br />Consegue escrever algumas letras ou números<br />Copia um triângulo e outras formas geométricas<br />Sabe de coisas usadas diariamente, como<br />dinheiro e comida<br />Fica em pé sobre um pé só por 10 segundos ou<br />mais<br />Consegue dar cambalhota<br />Usa garfo e colher e, às vezes, faca<br />Consegue ir ao banheiro sozinho<br />
+|}
+
+<b>SEGUIMENTOS EM SITUAÇÕES ESPECÍFICAS:
+
+<b>SÍFILIS CONGÊNITA</b>:
+
+Consultas ambulatoriais:<br/>
+- mensais até o 6° mês de vida<br/>
+- bimensais do 6° ao 12o mês;
+
+• Realizar VDRL (quantitativo) com 1 mês, 3, 6, 12 e 18 meses de idade, interrompendo o seguimento com dois exames consecutivos de VDRL negativos;
+
+• Realizar TPHA ou FTA-Abs para sífilis após os 18 meses de idade para a confirmação do caso; 
+
+• Caso sejam observados sinais clínicos compatíveis com a infecção treponêmica congênita, deve-se proceder à repetição dos exames sorológicos, ainda que não esteja no momento previsto acima;
+
+• Diante de elevação do título sorológico ou da sua não negativação até os 18 meses de idade, reinvestigar o paciente e proceder ao tratamento;
+
+• Recomenda-se o acompanhamento oftalmológico, neurológico e audiológico semestral por dois anos;
+
+• Nos casos em que o LCR mostrou-se alterado, deve ser realizada uma reavaliação liquórica a cada 6 meses até a normalização do mesmo; alterações persistentes 57 indicam avaliação clínico-laboratorial completa e retratamento;
+
+• Nos casos de crianças tratadas de forma inadequada, na dose e/ou tempo do tratamento preconizado, deve-se convocar a criança para reavaliação clínico-laboratorial, e reiniciar o tratamento da criança, obedecendo aos esquemas anteriormente descritos.
+
+{| class="wikitable" 
+|- style="text-align:center;"
+! colspan="4" style="font-weight:bold;" | Cuidados e seguimento com a pessoa com SD DE DOWN
+|-
+| 
+| recém nascidos<br />
+| crianças de 1-10 anos
+| adolescentes
+|-
+| exames<br />
+| - TSH: aos 6<br />meses e 1 ano<br />de idade<br />- hemograma:<br />aos 6 meses e<br />1 ano de idade<br />- cariótipo<br />- Ecocardio<br />
+| - TSH anual<br />- hemograma<br />anual<br />- Rx coluna<br />cervical (aos 3<br />e 10 anos)<br />- ecocardio (SN)
+| - TSH anual<br />- hemograma<br />anual<br />- glicemia jejum,<br />triglicerideos e<br />lipidograma (na<br />presença de<br />obesidade)<br />- Rx coluna<br />cervical (SN)<br />- ecocardio (SN)
+|-
+| Acompanhamentos
+| - visão semestral<br />- audição<br />semestral
+| - visão anual<br />- audição anual
+| - visão bianual<br />- audição anual<br />- ginecologica<br />anual
+|-
+| colspan="4" | <nowiki>*</nowiki> O cariótipo deve ser solicitado durante o primeiro ano de vida ou em qualquer momento se não tiver<br />sido realizado ainda.<br />** A avaliação radiológica deve ser realizada aos 3 e 10 anos, e em outros momentos na presença de<br />sintomatologia (dor cervical, fraqueza, torcicolo, alteração vesical e intestinal). Quando solicitada deve<br />ser realizado primeiramente em posição neutra, estando dentro da normalidade se procede com a<br />avaliação dinâmica em extensão e flexão. Alguns serviços de atendimento a SD optam pelo<br />acompanhamento clínico dispensando este exame.<br />*** Caso o primeiro ecocardiograma afaste malformações cardíacas não é necessário repeti-lo.
+|}
+
+<img src="https://github.com/user-attachments/assets/ca662f37-7122-43a0-a8e1-d7cba5bb4ade">
+
+<img src="https://github.com/user-attachments/assets/01523702-97d7-4ee0-badb-3c4416725b8d>
+
+Referências Bibliográficas:
+
+https://www.sbp.com.br/fileadmin/user_upload/__20958d-DC_No1_set_2018-_Teste_do_reflexo_vermelho.pdf<br/>
+https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_atencao_pessoa_sindrome_down.pdf<br/>
+https://bvsms.saude.gov.br/bvs/publicacoes/manual_sifilis_bolso.pdf<br/>
+https://bvsms.saude.gov.br/bvs/publicacoes/saude_crianca_crescimento_desenvolvimento.pdf<br/>
+https://www.sbp.com.br/fileadmin/user_upload/pdfs/ManPraticaAtend.pdf<br/>
+https://www.sbp.com.br/fileadmin/user_upload/23172c-Diretrizes-Consenso_sobre_Anemia_Ferropriva.pdf<br/>
+
+Download: https://github.com/user-attachments/files/20930701/PROTOCOLO.DE.PUERICULTURA.ATENCAO.PRIMARIA.A.SAUDE.pdf
