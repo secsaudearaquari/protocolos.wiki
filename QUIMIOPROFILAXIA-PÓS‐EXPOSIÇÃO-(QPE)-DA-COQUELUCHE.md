@@ -153,3 +153,5 @@ ___BRASIL. Ministério da Saúde. Secretaria de Vigilância em Saúde e Ambiente
 ___Centers for Diseases Control and Prevention (CDC). Whooping cough (pertussis). Postexposure Antimicrobial Prophylaxis [Internet]. [Access June 28 2024]. Available 2024. Available in: https://www.cdc.gov/pertussis/php/postexposureprophylaxis/index.html#:~:text=The%20primary%20objective%20of%20postexposure,be%20reasonable%20in%20some%20settings
 
 ___DODHIA H. CROWCROFT, S, BRAMLEY, J and MILLER E. UK Guidelines for use of erythomycin chemoprofilaxis in persons exposed to pertussis. Journal of Public Health Medicine. Vol. 24, Nº 3, p 200-206.
+
+Download [QUIMIOPROFILAXIA PÓS-EXPOSIÇÃO (QPE) DA COQUELUCHE.pdf](https://github.com/user-attachments/files/21315665/QUIMIOPROFILAXIA.POS-EXPOSICAO.QPE.DA.COQUELUCHE.pdf)
