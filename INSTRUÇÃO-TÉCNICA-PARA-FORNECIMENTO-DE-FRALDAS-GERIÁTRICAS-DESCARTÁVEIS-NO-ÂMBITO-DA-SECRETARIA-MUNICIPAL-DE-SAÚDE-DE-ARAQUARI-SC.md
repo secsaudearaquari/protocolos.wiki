@@ -77,4 +77,6 @@ Vigência para adequação dos processos: 01/06/2026<br/><br/>
 
 ## ANEXO 1 – FICHA DE CADASTRO
 
-<img width="592" height="665" alt="image" src="https://github.com/user-attachments/assets/de6611f7-e8a0-4627-97ac-558e1ba766bb" />
+<img width="592" height="665" alt="image" src="https://github.com/user-attachments/assets/de6611f7-e8a0-4627-97ac-558e1ba766bb" /><br/>
+
+Download: https://github.com/user-attachments/files/28014262/NOTA.TECNICA.FRALDA.pdf
