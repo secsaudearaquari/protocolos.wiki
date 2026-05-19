@@ -2,7 +2,7 @@
 **SECRETARIA MUNICIPAL DE SAÚDE**
 
 **IT nº 06/2026 – SMS<br/>**
-**Instrução Técnica para fornecimento de Fraldas Geriátricas Descartáveis**br/>
+**Instrução Técnica para fornecimento de Fraldas Geriátricas Descartáveis**<br/>
 **Assunto: Fornecimento de Fraldas Geriátricas Descartáveis no âmbito da Secretaria Municipal de Saúde de Araquari/SC<br/>**
 **1ª Versão - Substitui o Protocolo de Fornecimento de Fraldas Geriátricas Descartáveis (2ª atualização, 2021)<br/>**
 **Data: 25/03/2026<br/>**
