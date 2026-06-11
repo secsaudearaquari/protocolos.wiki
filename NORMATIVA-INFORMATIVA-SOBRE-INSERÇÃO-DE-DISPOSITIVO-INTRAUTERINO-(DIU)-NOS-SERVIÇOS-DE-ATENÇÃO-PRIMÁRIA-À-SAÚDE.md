@@ -321,3 +321,6 @@ Conselho Federal de Enfermagem (COFEN). Resolução COFEN nº 690, de 4 de fever
 Conselho Federal de Enfermagem (COFEN). Resolução COFEN nº 802, de 16 de janeiro de 2026. Atualiza o Anexo da Resolução COFEN nº 690/2022, que normatiza a atuação do enfermeiro no planejamento familiar e reprodutivo. Brasília: COFEN, 2026.
 
 Prefeitura de Florianópolis. Protocolo de Enfermagem – Volume 3: Cuidado em Saúde da Mulher: acolhimento às demandas da mulher nos diferentes ciclos de vida. Versão 1.6. Atualização de outubro de 2025. Florianópolis, 2025.
+
+Download: 
+[NORMATIVA INFORMATIVA SOBRE INSERÇÃO DE DISPOSITIVO INTRAUTERINO (DIU) NOS SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE.pdf](https://github.com/user-attachments/files/28842680/NORMATIVA.INFORMATIVA.SOBRE.INSERCAO.DE.DISPOSITIVO.INTRAUTERINO.DIU.NOS.SERVICOS.DE.ATENCAO.PRIMARIA.A.SAUDE.pdf)
