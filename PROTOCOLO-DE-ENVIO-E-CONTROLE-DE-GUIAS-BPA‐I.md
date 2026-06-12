@@ -110,4 +110,4 @@ Data de aprovação: 21/10/2025 – Câmara Técnica
 Setor responsável: Controle, Avaliação e Regulação
 Secretaria Municipal de Saúde de Araquari
 
-Download: [PROTOCOLO BPA-I 005.2025.pdf](https://github.com/user-attachments/files/28892216/PROTOCOLO.BPA-I.005.2025.pdf)
+Download: [PROTOCOLO DE ENVIO E CONTROLE DE GUIAS BPA‐I](https://github.com/user-attachments/files/28892216/PROTOCOLO.BPA-I.005.2025.pdf)
