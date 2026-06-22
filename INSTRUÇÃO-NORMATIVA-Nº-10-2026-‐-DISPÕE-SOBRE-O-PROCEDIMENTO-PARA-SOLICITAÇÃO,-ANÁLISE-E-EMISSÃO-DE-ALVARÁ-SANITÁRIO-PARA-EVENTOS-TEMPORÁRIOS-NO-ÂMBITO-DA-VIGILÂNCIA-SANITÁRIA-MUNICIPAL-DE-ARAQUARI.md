@@ -138,7 +138,7 @@ II – **0,2 UFM** por participante/terceiro cadastrado.
 
 **Parágrafo único.** A não restituição prevista no caput fundamenta-se na efetiva prestação do serviço administrativo de análise documental, avaliação técnica e processamento do pedido de licenciamento sanitário.
 
-**CAPÍTULO IV - DA ANÁLISE E FISCALIZAÇÃO**
+### **CAPÍTULO IV - DA ANÁLISE E FISCALIZAÇÃO**
 
 **Art. 12** A Vigilância Sanitária realizará análise documental e poderá solicitar documentação complementar ou adequações, quando necessário.
 
