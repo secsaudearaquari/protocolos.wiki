@@ -79,4 +79,4 @@ Vigência para adequação dos processos: 01/06/2026<br/><br/>
 
 <img width="592" height="665" alt="image" src="https://github.com/user-attachments/assets/de6611f7-e8a0-4627-97ac-558e1ba766bb" /><br/>
 
-Download: https://github.com/user-attachments/files/28014262/NOTA.TECNICA.FRALDA.pdf
+Download: [INSTRUÇÃO TÉCNICA PARA FORNECIMENTO DE FRALDAS GERIÁTRICAS DESCARTÁVEIS NO ÂMBITO DA SECRETARIA MUNICIPAL DE SAÚDE DE ARAQUARI SC.pdf](https://github.com/user-attachments/files/29252630/INSTRUCAO.TECNICA.PARA.FORNECIMENTO.DE.FRALDAS.GERIATRICAS.DESCARTAVEIS.NO.AMBITO.DA.SECRETARIA.MUNICIPAL.DE.SAUDE.DE.ARAQUARI.SC.pdf)
