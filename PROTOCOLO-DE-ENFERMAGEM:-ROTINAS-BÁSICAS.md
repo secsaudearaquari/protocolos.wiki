@@ -2121,7 +2121,7 @@ Referência Bibliográfica
 
 _Retirada_ _de_ _pontos__._ Disponível em : [http://www.portaldaenfermagem.com.br/protocolos\_read.asp?id=327](http://www.portaldaenfermagem.com.br/protocolos_read.asp?id=327)  Acesso em: 17/05/2017.
 
-### ROTINA 017: MEDIDAS** **ANTROPOMÉTRICAS
+### ROTINA 017: MEDIDAS ANTROPOMÉTRICAS
 
 CIAP-2: A31
 
