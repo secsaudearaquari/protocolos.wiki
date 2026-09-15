@@ -35,8 +35,8 @@ Data de Aprovação em Câmara Técnica: 21/08/2026
 - [7. FLUXO DE ATENDIMENTO](#7-fluxo-de-atendimento)
 - [8. DESCRIÇÃO DAS ATIVIDADES](#8-descrição-das-atividades)
 - [9. PROTOCOLO DE ATENDIMENTO CLÍNICO NA SUSPEITA DE ESPOROTRICOSE](#9-protocolo-de-atendimento-clínico-na-suspeita-de-esporotricose)
-- [10. ANEXOS](#10-anexos)
-- [REFERÊNCIAS BIBLIOGRÁFICAS](#referências-bibliográficas)
+- [10. REFERÊNCIAS BIBLIOGRÁFICAS](#10-referências-bibliográficas)
+- [11. ANEXOS](#11-anexos)
 
 ## 1. INTRODUÇÃO
 
@@ -1155,13 +1155,7 @@ Nos casos notificados, a Vigilância Epidemiológica deverá ser comunicada para
 
 Quando houver investigação ambiental ou animal relacionada ao caso humano, a Vigilância Ambiental deverá ser informada sobre o encerramento para atualização das ações de vigilância e controle.
 
-## 10. ANEXOS
-
-ANEXO I - FICHA DE NOTIFICAÇÃO/INVESTIGAÇÃO INDIVIDUAL (GODATA).
-
-[Download PDF](https://github.com/user-attachments/files/22749038/ficha.godata.-.esporotricose.humana.1.1.pdf)
-
-## 11. REFERÊNCIAS BIBLIOGRÁFICAS
+## 10. REFERÊNCIAS BIBLIOGRÁFICAS
 
 BRASIL. Ministério da Saúde. Secretaria de Vigilância em Saúde e Ambiente. Guia de Vigilância em Saúde: volume único. 6. ed. Brasília: Ministério da Saúde, 2024. Disponível em: https://www.gov.br/saude/pt-br. Acesso em: junho de 2025.
 
@@ -1188,5 +1182,13 @@ OROFINO-COSTA, R. et al. Sporotrichosis: an update on epidemiology, etiopathogen
 Dermatologia, Rio de Janeiro, v. 92, n. 5, p. 606-620, 2017.
 
 BENNETT, J. E. Agentes antifúngicos. In: GILMAN, A. G.; GOODMAN, A. G. (ed.). Goodman & Gilman: As Bases Farmacológicas da Terapêutica. 10. ed. Rio de Janeiro: Guanabara-Koogan, 2001. p. 977-997.
+
+## 11. ANEXOS
+
+ANEXO I - FICHA DE NOTIFICAÇÃO/INVESTIGAÇÃO INDIVIDUAL (GODATA).
+
+[Download PDF](https://github.com/user-attachments/files/22749038/ficha.godata.-.esporotricose.humana.1.1.pdf)
+
+***
 
 Download: [PROTOCOLO MUNICIPAL: ESPOROTRICOSE HUMANA.pdf](https://github.com/user-attachments/files/22749092/PROTOCOLO.MUNICIPAL.-.ESPOROTRICOSE.HUMANA.pdf)
