@@ -1,5 +1,29 @@
 # PROTOCOLO MUNICIPAL: ESPOROTRICOSE HUMANA
 
+Título: ESPOROTRICOSE HUMANA
+
+Área Técnica Responsável: Vigilância Epidemiológica e Ambiental - Vigilância em Saúde
+
+Elaborado por Ana Beatriz B. C. Alves - Enfermeira da Vigilância Epidemiológica, COREN-SC 653.291 e Karoll Fransozi Souza - Supervisora da Vigilância Ambiental. 
+
+Com colaborações e revisões por:
+
+-Ana Paula dos Reis. Enfermeira Responsável Técnica. COREN-SC 90.814;
+
+-Carolina Otto. Enfermeira da Atenção Primária à Saúde COREN-SC 273.980;
+
+-Daniela Bueno Ribeiro. Médica da Vigilância Epidemiológica. CRM-SC 10678
+
+-Joesa Rosa da Silveira. Farmacêutica da Farmácia Central. CRF-SC 14428;
+
+-Lucélio Henning Junior. Médico da Atenção Primária à Saúde.  CRM-SC 32719;
+
+-Roberta Tramontini. Enfermeira da Média e Alta Complexidade COREN-SC 272.927;
+
+Diretor de Vigilância em Saúde: Eduir Lindolpho dos Santos
+
+Data de Aprovação em Câmara Técnica: 21/08/2026
+
 ## Índice
 
 - [1. INTRODUÇÃO](#1-introdução)
@@ -10,7 +34,8 @@
 - [6. ATRIBUIÇÕES PROFISSIONAIS](#6-atribuições-profissionais)
 - [7. FLUXO DE ATENDIMENTO](#7-fluxo-de-atendimento)
 - [8. DESCRIÇÃO DAS ATIVIDADES](#8-descrição-das-atividades)
-- [9. ANEXOS](#9-anexos)
+- [9. PROTOCOLO DE ATENDIMENTO CLÍNICO NA SUSPEITA DE ESPOROTRICOSE](#9-protocolo-de-atendimento-clínico-na-suspeita-de-esporotricose)
+- [10. ANEXOS](#10-anexos)
 - [REFERÊNCIAS BIBLIOGRÁFICAS](#referências-bibliográficas)
 
 ## 1. INTRODUÇÃO
@@ -314,13 +339,829 @@ a solicitação formal ao Ministério da Saúde ou à Secretaria de Estado da Sa
 Uma vez iniciado o tratamento, o paciente deverá ser acompanhado mensalmente pela unidade de saúde de referência, com avaliações clínicas periódicas,
 solicitação de exames laboratoriais de controle e monitoramento da resposta terapêutica, até a completa resolução das lesões e o atendimento aos critérios clínicos de cura.
 
-## 9. ANEXOS
+## 9. PROTOCOLO DE ATENDIMENTO CLÍNICO NA SUSPEITA DE ESPOROTRICOSE
+
+O roteiro prioriza uma investigação epidemiológica detalhada, focando no contato com felinos e/ou outros animais e solo, somada a um exame dermatológico minucioso que utiliza registros fotográficos para monitorar a evolução das lesões. Além da análise física, o guia determina a realização de exames laboratoriais e testes rápidos para identificar possíveis comorbidades ou estados de imunossupressão que possam agravar o quadro.
+
+A confirmação diagnóstica deve buscar o padrão-ouro via cultura de fungos, permitindo a diferenciação entre as formas cutâneas e as raras manifestações extracutâneas da doença.
+
+Por fim, o texto define diretrizes para o acompanhamento terapêutico constante, estipulando critérios objetivos para a confirmação da cura clínica definitiva.
+
+### 9.1 CRITÉRIOS EPIDEMIOLÓGICOS E AVALIAÇÃO CLÍNICA
+
+A avaliação inicial constitui etapa fundamental para o diagnóstico da esporotricose, devendo integrar informações epidemiológicas, história clínica, exame físico dermatológico e avaliação sistêmica do paciente.
+
+A investigação epidemiológica detalhada permite estabelecer a relação entre a exposição ao fungo e o aparecimento das lesões, contribuindo para a definição da hipótese diagnóstica e para a diferenciação entre as formas de transmissão ambiental e zoonótica.
+
+Entre os principais fatores epidemiológicos que deverão ser investigados destacam-se:
+
+● Exposição ocupacional ou recreativa ao solo, matéria orgânica, vegetação, espinhos, jardinagem, agricultura, manejo de plantas, florestas, matas e zonas rurais;
+
+● História de trauma cutâneo, mesmo que de pequena intensidade, que possa ter servido como porta de entrada para o fungo;
+
+● Contato com felinos, principalmente animais doentes ou portadores de lesões cutâneas sugestivas de esporotricose;
+
+● Presença de outros animais no domicílio ou contato com pessoas e animais apresentando lesões semelhantes;
+
+● Residência em áreas com ocorrência conhecida da doença ou viagens recentes para regiões endêmicas;
+
+● Presença de condições que possam predispor ao desenvolvimento de formas graves, especialmente imunossupressão, como infecção pelo HIV, uso de imunossupressores, neoplasias, transplantes ou outras condições clínicas relevantes.
+
+A integração dessas informações é indispensável para construção da linha temporal da doença e para o direcionamento da investigação diagnóstica.
+
+### 9.1.1 Avaliação Epidemiológica
+
+Na primeira consulta deverá ser realizada investigação epidemiológica detalhada, registrando no prontuário, sempre que possível:
+
+● Local de residência do paciente;
+
+● Ocupação profissional;
+
+● Histórico de viagens recentes para áreas endêmicas;
+
+● Contato com gatos, especialmente animais doentes, abandonados ou apresentando lesões ulceradas;
+
+● Existência de outros animais no domicílio;
+
+● Contato com pessoas ou animais acometidos por lesões cutâneas semelhantes;
+
+● Exposição ocupacional ou recreativa a:
+
+> solo;
+
+> matéria orgânica;
+
+> vegetação;
+
+> espinhos;
+
+> jardinagem;
+
+> agricultura;
+
+> manejo de plantas;
+
+> florestas;
+
+> matas;
+
+> zona rural.
+
+● História de trauma local, mesmo que de pequena intensidade;
+
+● Tempo de evolução das lesões e progressão clínica, construindo uma linha temporal desde o aparecimento da primeira lesão até a consulta.
+
+Essas informações deverão ser registradas detalhadamente, uma vez que possuem importante valor para definição da hipótese diagnóstica e para subsidiar as ações de vigilância epidemiológica.
+
+### 9.1.2 Anamnese Clínica
+
+Durante a consulta deverão ser registrados, no mínimo, os seguintes aspectos clínicos:
+
+● Data de início da lesão;
+
+● Forma de evolução clínica;
+
+● Presença de dor, prurido ou sensibilidade local;
+
+● Presença de secreção;
+
+● Episódios anteriores semelhantes;
+
+● Tratamentos previamente realizados;
+
+● Uso recente de antibióticos;
+
+● Uso recente de antifúngicos;
+
+● Uso recente de corticoides;
+
+● Presença de comorbidades;
+
+● Uso de medicamentos imunossupressores;
+
+● Gestação;
+
+● Histórico de alergias medicamentosas.
+
+A anamnese deverá ser complementada sempre que necessário, considerando as particularidades clínicas de cada paciente.
+
+### 9.1.3 Exame Físico Dermatológico
+
+Realizar avaliação dermatológica completa, descrevendo detalhadamente todas as lesões observadas.
+
+Deverão ser registrados:
+
+● Número de lesões;
+
+● Localização anatômica;
+
+● Distribuição corporal;
+
+● Morfologia;
+
+● Profundidade;
+
+● Dimensões das lesões (em centímetros);
+
+● Tipo de lesão, classificando-as como:
+
+> pápula;
+
+> nódulo;
+
+> placa;
+
+> úlcera;
+
+> lesão ulcerovegetante;
+
+> lesão vegetante;
+
+> lesão verrucosa.
+
+Sempre que possível, recomenda-se manter padronização na descrição das lesões durante todas as consultas de seguimento, permitindo comparação objetiva da evolução clínica.
+
+### **9.1.4 Aspecto das Lesões
+
+Além da caracterização morfológica, deverão ser avaliados e registrados:
+
+● Bordas;
+
+● Presença de crostas;
+
+● Exsudato;
+
+● Aspecto do fundo da lesão;
+
+● Presença de necrose.
+
+Também deverão ser pesquisados sinais flogísticos, incluindo:
+
+● Dor;
+
+● Calor;
+
+● Edema;
+
+● Hiperemia.
+
+Avaliar ainda:
+
+● Mobilidade das lesões;
+
+● Aderência aos planos profundos;
+
+● Presença de flutuação.
+
+Na avaliação do sistema linfático deverão ser pesquisados:
+
+● Linfangite;
+
+● Cordões linfáticos palpáveis;
+
+● Linfonodomegalias regionais.
+
+Esses achados possuem importância tanto para classificação clínica da doença quanto para o acompanhamento da resposta ao tratamento.
+
+### 9.1.5 Avaliação Sistêmica
+
+Embora a maioria dos casos apresente acometimento exclusivamente cutâneo, todos os pacientes deverão ser submetidos à avaliação clínica sistêmica visando identificar sinais de disseminação da doença.
+
+Deverão ser investigados:
+
+● Febre;
+
+● Mal-estar;
+
+● Perda ponderal;
+
+● Artralgias;
+
+● Mialgias;
+
+● Dispneia;
+
+● Tosse;
+
+● Sintomas neurológicos;
+
+● Alterações oculares;
+
+● Lesões em mucosas.
+
+A presença desses sinais poderá indicar formas extracutâneas da esporotricose, devendo ser considerada a necessidade de investigação complementar e encaminhamento especializado.
+
+### 9.1.6 Registro Fotográfico
+
+O registro fotográfico constitui importante ferramenta para o acompanhamento evolutivo das lesões.
+
+Sempre que possível deverão ser realizadas fotografias contemplando:
+
+● visão panorâmica da região acometida;
+
+● aproximação da lesão;
+
+● utilização de régua ou escala para mensuração.
+
+Todas as imagens deverão ser anexadas ao prontuário eletrônico na aba Anexos, permitindo comparação evolutiva durante todo o tratamento.
+
+Sempre que disponível, recomenda-se a solicitação de Teledermatologia, registrando o número da solicitação na evolução médica e anexando o respectivo laudo ao prontuário eletrônico.
+
+Na suspeita clínica de esporotricose, a Vigilância Epidemiológica deverá ser comunicada para discussão do caso, apoio na definição diagnóstica, orientação quanto aos fluxos municipais e acompanhamento da investigação epidemiológica.
+
+Observação: Caso exista animal com diagnóstico confirmado por médico-veterinário, a notificação do caso humano no GoData será suficiente para o início da investigação epidemiológica. Nos casos em que houver apenas suspeita humana sem confirmação da doença no animal, a Vigilância Ambiental deverá ser acionada para investigação, avaliação do animal e adoção das medidas previstas no fluxo municipal.
+
+### 9.2 FORMAS CLÍNICAS DA ESPOROTRICOSE
+
+A esporotricose apresenta diferentes manifestações clínicas, cuja identificação é fundamental para o correto manejo terapêutico, definição do prognóstico e acompanhamento do paciente.
+
+As apresentações clínicas dividem-se em formas cutâneas e extracutâneas, sendo a forma linfocutânea a mais frequente. A classificação clínica deverá ser realizada após integração dos dados epidemiológicos, clínicos e laboratoriais, permitindo direcionar a conduta assistencial e o seguimento do caso.
+
+As formas clínicas são classificadas em:
+
+● Esporotricose cutânea fixa;
+
+● Esporotricose linfocutânea;
+
+● Esporotricose cutânea disseminada;
+
+● Esporotricose extracutânea.
+
+### 9.2.1 Esporotricose Cutânea Fixa
+
+A forma cutânea fixa caracteriza-se pela presença de lesão única, restrita ao local de inoculação do fungo, sem evidências de disseminação pelos vasos linfáticos. Geralmente representa uma resposta imunológica eficaz do hospedeiro, limitando a infecção ao local de entrada do agente etiológico.
+
+As principais características clínicas incluem:
+
+● Presença de lesão única;
+
+● Restrição ao local de inoculação;
+
+● Ausência de disseminação linfática;
+
+● Evolução localizada, sem formação de nódulos em cadeia.
+
+As lesões podem apresentar-se sob diferentes aspectos morfológicos, incluindo pápulas, nódulos, placas infiltradas ou úlceras, devendo ser descritas detalhadamente durante o exame físico.
+
+A classificação como forma cutânea fixa deverá considerar a integração entre os dados epidemiológicos, o exame físico e os exames laboratoriais.
+
+Sempre que possível, recomenda-se confirmação diagnóstica por meio de cultura para fungos, considerada o padrão-ouro, podendo ser complementada por exame hist
+
+### 9.2.2 Esporotricose Cutânea Disseminada
+
+A forma cutânea disseminada caracteriza-se pela presença de múltiplas lesões distribuídas em diferentes segmentos corporais, geralmente sem continuidade anatômica entre si.
+
+Essa apresentação clínica está frequentemente associada a estados de imunossupressão, sendo mais observada em pacientes vivendo com HIV/AIDS, transplantados, usuários de imunossupressores ou portadores de outras condições que comprometam a resposta imunológica.
+
+As principais características incluem:
+
+\- Múltiplas lesões cutâneas distribuídas em diferentes regiões do corpo;
+
+\- Ausência de padrão exclusivamente linfático;
+
+\- Associação frequente à imunossupressão;
+
+\- Maior risco de evolução para formas graves da doença.
+
+Durante a avaliação clínica deverá ser realizada investigação sistemática da presença de sinais e sintomas sistêmicos, tais como:
+
+\- Febre;
+
+\- Mal-estar;
+
+\- Perda ponderal;
+
+\- Artralgias;
+
+\- Mialgias;
+
+\- Dispneia;
+
+\- Tosse;
+
+\- Sintomas neurológicos;
+
+\- Alterações oculares;
+
+\- Lesões em mucosas.
+
+A identificação dessas manifestações poderá indicar acometimento extracutâneo, exigindo investigação complementar e eventual encaminhamento para serviço especializado.
+
+Nos pacientes com suspeita de forma disseminada recomenda-se atenção especial para investigação de condições de imunossupressão, incluindo realização de testes rápidos para HIV, além dos demais exames laboratoriais previstos neste protocolo.
+
+### 9.2.3 Esporotricose Linfocutânea
+
+A forma linfocutânea representa a apresentação clínica mais frequente da esporotricose, correspondendo à maioria dos casos diagnosticados.
+
+Caracteriza-se inicialmente pelo aparecimento de um nódulo ou úlcera no local da inoculação do fungo, seguido da disseminação pelos vasos linfáticos superficiais, originando novos nódulos ao longo do trajeto linfático.
+
+As principais características clínicas incluem:
+
+● Lesão inicial no local de inoculação;
+
+● Progressão pelos vasos linfáticos;
+
+● Formação de nódulos em cadeia ("rosário esporotricótico");
+
+● Presença de linfangite;
+
+● Cordões linfáticos palpáveis;
+
+● Linfonodomegalia regional.
+
+Durante o exame físico, o profissional deverá pesquisar cuidadosamente a presença de linfangite, cordões linfáticos e aumento de linfonodos regionais, registrando detalhadamente esses achados no prontuário.
+
+O acompanhamento clínico deverá contemplar avaliação periódica da regressão das lesões e da resolução do comprometimento linfático.
+
+Para que seja considerada cura clínica nessa forma de apresentação, além da cicatrização completa das lesões cutâneas, deverá ocorrer desaparecimento da linfangite e resolução dos demais sinais inflamatórios.
+
+### 9.2.4 Esporotricose Extracutânea
+
+A forma extracutânea representa aproximadamente 2% dos casos de esporotricose, sendo considerada uma apresentação menos frequente, porém potencialmente mais grave.
+
+Essa forma ocorre predominantemente em indivíduos imunossuprimidos, podendo acometer diversos órgãos e sistemas.
+
+Os principais locais de acometimento incluem:
+
+● Mucosas;
+
+● Olhos;
+
+● Pulmões;
+
+● Sistema osteoarticular;
+
+● Sistema nervoso central.
+
+Durante a avaliação clínica deverão ser pesquisados sinais e sintomas sugestivos de acometimento sistêmico, incluindo:
+
+Sintomas gerais
+
+● Febre;
+
+● Mal-estar;
+
+● Perda ponderal.
+
+Sistema osteoarticular
+
+● Artralgias;
+
+● Mialgias.
+
+Sistema respiratório
+
+● Tosse;
+
+● Dispneia.
+
+Sistema nervoso
+
+● Alterações neurológicas;
+
+● Cefaleia persistente;
+
+● Déficits neurológicos, quando presentes.
+
+Sistema ocular
+
+● Conjuntivite granulomatosa;
+
+● Dor ocular;
+
+● Hiperemia;
+
+● Alterações visuais.
+
+Mucosas
+
+Avaliar presença de lesões ulceradas ou infiltrativas em mucosa oral, nasal ou outras mucosas acessíveis ao exame clínico.
+
+A identificação de qualquer manifestação compatível com acometimento extracutâneo deverá motivar investigação complementar e encaminhamento para avaliação especializada.
+
+Em pacientes imunossuprimidos, a investigação dessas manifestações torna-se ainda mais relevante, considerando o maior risco de disseminação da doença.
+
+A classificação da forma clínica deverá sempre considerar a integração entre os achados epidemiológicos, clínicos e laboratoriais, permitindo definir a conduta terapêutica mais adequada e o acompanhamento necessário para cada caso.
+
+### 9.3 DIAGNÓSTICO DIFERENCIAL E HIPÓTESE DIAGNÓSTICA
+
+O diagnóstico da esporotricose baseia-se na integração dos dados epidemiológicos, clínicos e laboratoriais. Entretanto, devido à grande variedade de manifestações cutâneas apresentadas pela doença, torna-se indispensável a realização de diagnóstico diferencial com outras enfermidades infecciosas, inflamatórias e neoplásicas que podem apresentar características semelhantes.
+
+A correta diferenciação entre essas patologias reduz o risco de tratamentos inadequados e contribui para o diagnóstico precoce da esporotricose.
+
+### 9.3.1 Diagnóstico Diferencial
+
+Durante a avaliação clínica deverão ser consideradas, entre outras, as seguintes doenças:
+
+**Infecções parasitárias e fúngicas**
+
+● Leishmaniose Tegumentar Americana;
+
+● Cromoblastomicose;
+
+● Paracoccidioidomicose;
+
+● Outras micoses profundas.
+
+**Infecções bacterianas**
+
+● Piodermites bacterianas;
+
+● Nocardiose;
+
+● Tuberculose cutânea;
+
+● Micobacterioses cutâneas.
+
+**Infecções Sexualmente Transmissíveis**
+
+Em pacientes com lesões ulceradas ou apresentações clínicas compatíveis, deverão ser consideradas:
+
+● Sífilis secundária;
+
+● Sífilis terciária.
+
+A realização de testes rápidos para sífilis integra a avaliação laboratorial inicial, auxiliando tanto na investigação de diagnósticos diferenciais quanto na identificação de condições concomitantes.
+
+**Neoplasias Cutâneas**
+
+Também deverão ser consideradas:
+
+● Carcinoma Espinocelular;
+
+● Carcinoma Basocelular.
+
+A diferenciação entre essas patologias deverá considerar principalmente:
+
+● história epidemiológica;
+
+● tempo de evolução;
+
+● localização das lesões;
+
+● morfologia;
+
+● presença ou ausência de linfangite;
+
+● características inflamatórias;
+
+● resposta a tratamentos prévios.
+
+Sempre que houver dúvida diagnóstica, recomenda-se confirmação laboratorial por meio de cultura para fungos, exame histopatológico ou outros métodos complementares disponíveis.
+
+### 9.3.2 Hipótese Diagnóstica
+
+Após integração das informações obtidas na avaliação epidemiológica, anamnese, exame físico e exames laboratoriais, o profissional deverá estabelecer a hipótese diagnóstica e classificar a apresentação clínica da doença.
+
+A hipótese diagnóstica deverá contemplar:
+
+● provável forma clínica da esporotricose;
+
+● diagnósticos diferenciais considerados;
+
+● necessidade de exames complementares;
+
+● indicação de coleta de material para cultura fúngica ou biópsia;
+
+● necessidade de encaminhamento para Teledermatologia ou avaliação especializada, quando pertinente.
+
+A definição da hipótese diagnóstica orientará a condução clínica do caso, o início do tratamento, o acompanhamento evolutivo e as ações de vigilância epidemiológica.
+
+### 9.4 AVALIAÇÃO LABORATORIAL INICIAL
+
+A avaliação laboratorial inicial possui como objetivos confirmar o diagnóstico, identificar condições clínicas associadas, avaliar fatores de risco para formas graves da doença e garantir segurança para o início da terapia antifúngica.
+
+Antes do início do tratamento recomenda-se solicitar:
+
+Avaliação da função hepática
+
+● Aspartato Aminotransferase (AST/TGO);
+
+● Alanina Aminotransferase (ALT/TGP);
+
+● Gama-glutamil transferase (Gama-GT);
+
+● Bilirrubinas totais e frações;
+
+● Fosfatase Alcalina.
+
+Esses exames são fundamentais para avaliação da função hepática antes do início do tratamento, especialmente nos pacientes que utilizarão itraconazol, devido ao potencial risco de hepatotoxicidade.
+
+Avaliação da função renal
+
+Solicitar:
+
+● Ureia;
+
+● Creatinina.
+
+Esses exames permitem avaliar a função renal e identificar possíveis limitações para o tratamento medicamentoso.
+
+Hemograma
+
+Solicitar hemograma completo para avaliação geral do estado clínico do paciente.
+
+Testes rápidos
+
+Recomenda-se realizar:
+
+● HIV;
+
+● Sífilis;
+
+● Hepatite B;
+
+● Hepatite C.
+
+A realização desses testes permite identificar estados de imunossupressão, doenças concomitantes e fatores que possam interferir na evolução clínica ou na segurança terapêutica.
+
+Outros exames laboratoriais poderão ser solicitados conforme idade, comorbidades, manifestações clínicas ou tratamento proposto, a critério médico.
+
+### 9.4.1 Confirmação Diagnóstica
+
+Sempre que possível, deverá ser realizada confirmação laboratorial da esporotricose.
+
+Os principais métodos diagnósticos incluem:
+
+● Cultura para fungos (padrão-ouro);
+
+● Exame micológico;
+
+● Exame histopatológico;
+
+● Métodos moleculares, quando disponíveis.
+
+A cultura fúngica permanece como método de escolha por permitir o isolamento e identificação do agente etiológico, sendo considerada o padrão-ouro para confirmação da doença.
+
+O exame histopatológico poderá auxiliar no diagnóstico ao demonstrar infiltrado granulomatoso e estruturas fúngicas compatíveis, especialmente quando associado a colorações especiais.
+
+Métodos moleculares, como a Reação em Cadeia da Polimerase (PCR), poderão ser utilizados quando disponíveis em centros de referência.
+
+### 9.4.2 Monitoramento Laboratorial Durante o Tratamento
+
+Não existe periodicidade fixa para repetição dos exames laboratoriais durante o tratamento.
+
+A necessidade de novos exames deverá ser avaliada em cada consulta de acompanhamento, considerando:
+
+● quadro clínico;
+
+● evolução das lesões;
+
+● presença de comorbidades;
+
+● ocorrência de efeitos adversos;
+
+● uso de itraconazol;
+
+● alterações previamente identificadas.
+
+Recomenda-se que a função hepática seja reavaliada periodicamente durante o uso de itraconazol, especialmente em pacientes com fatores de risco para hepatotoxicidade.
+
+Nas consultas de seguimento, o profissional deverá registrar:
+
+● evolução clínica;
+
+● adesão ao tratamento;
+
+● presença de efeitos adversos;
+
+● necessidade de repetição dos exames laboratoriais;
+
+● condutas adotadas.
+
+Essa avaliação contínua permite identificar precocemente possíveis complicações relacionadas ao tratamento e garante maior segurança durante todo o acompanhamento do paciente.
+
+### 9.5 TRATAMENTO DA ESPOROTRICOSE E ACOMPANHAMENTO CLÍNICO
+
+O tratamento da esporotricose deverá ser instituído conforme a forma clínica da doença, condições clínicas do paciente e recomendações vigentes do Ministério da Saúde e da Secretaria de Estado da Saúde de Santa Catarina.
+
+O medicamento de primeira escolha para a maioria das formas cutâneas é o itraconazol, devendo sua utilização observar as contra indicações, possíveis interações medicamentosas e necessidade de monitoramento clínico e laboratorial durante todo o tratamento.
+
+Nos casos graves, disseminados, extracutâneos ou em situações especiais, o manejo deverá seguir as recomendações específicas dos protocolos estadual e nacional vigentes, podendo ser necessária avaliação por especialista e utilização de outros antifúngicos.
+
+É fundamental orientar o paciente quanto à importância da adesão ao tratamento, esclarecendo que a interrupção precoce da medicação poderá favorecer recidivas e prolongamento da doença.
+
+O tratamento deverá ser mantido conforme orientação médica, respeitando o tempo mínimo recomendado após a resolução clínica das lesões.
+
+### 9.5.1 Acompanhamento Clínico
+
+O acompanhamento clínico tem como objetivo avaliar a resposta ao tratamento, monitorar possíveis efeitos adversos dos medicamentos, identificar precocemente complicações e confirmar a cura clínica.
+
+Inicialmente, recomenda-se que os pacientes sejam reavaliados em consultas semanais ou quinzenais. Após estabilização clínica e adequada evolução das lesões, o intervalo poderá ser ampliado para consultas mensais, mantendo-se o seguimento até a alta médica.
+
+Em todas as consultas deverão ser registrados:
+
+● evolução clínica das lesões;
+
+● aparecimento de novas lesões;
+
+● regressão das lesões previamente existentes;
+
+● presença de linfangite;
+
+● resolução dos cordões linfáticos;
+
+● presença de secreção ou sinais inflamatórios;
+
+● sintomas sistêmicos;
+
+● adesão ao tratamento;
+
+● efeitos adversos relacionados à medicação;
+
+● necessidade de repetição dos exames laboratoriais.
+
+Sempre que possível, deverão ser realizados novos registros fotográficos das lesões, utilizando o mesmo padrão adotado na avaliação inicial, permitindo comparação objetiva da evolução clínica.
+
+Também deverá ser registrada a resposta da Teledermatologia, quando utilizada, bem como eventuais alterações de conduta decorrentes dessa avaliação.
+
+### 9.5.2 Monitoramento Laboratorial Durante o Tratamento
+
+O itraconazol apresenta potencial hepatotóxico, tornando indispensável o monitoramento clínico e laboratorial dos pacientes em uso desse medicamento. Antes do início do tratamento deverão ser avaliadas as provas de função hepática.
+
+Durante o acompanhamento, caberá ao médico assistente avaliar a necessidade de repetição dos exames laboratoriais, considerando:
+
+● tempo de tratamento;
+
+● presença de comorbidades;
+
+● uso concomitante de outras medicações;
+
+● aparecimento de sintomas sugestivos de hepatotoxicidade;
+
+● alterações previamente identificadas;
+
+● idade do paciente;
+
+● resposta clínica ao tratamento.
+
+A periodicidade da repetição dos exames deverá ser individualizada conforme a avaliação clínica. Além da função hepática, poderão ser repetidos outros exames laboratoriais sempre que houver indicação clínica.
+
+### 9.5.3 Avaliação da Adesão ao Tratamento
+
+Em todas as consultas deverá ser avaliada a adesão ao tratamento medicamentoso.
+
+O profissional deverá orientar o paciente quanto:
+
+● à importância da utilização correta da medicação;
+
+● ao tempo necessário para obtenção da cura;
+
+● à necessidade de não interromper o tratamento sem orientação médica;
+
+● aos possíveis efeitos adversos;
+
+● à importância do comparecimento às consultas de acompanhamento.
+
+Sempre que identificadas dificuldades relacionadas à adesão, deverão ser adotadas medidas educativas visando favorecer a continuidade do tratamento.
+
+### 9.5.4 Orientações ao Paciente Durante o Tratamento
+
+O paciente deverá receber orientações claras quanto à importância da adesão ao tratamento, sendo informado de que a interrupção precoce da medicação poderá comprometer a resposta terapêutica e favorecer recidivas da doença.
+
+Durante todo o período de tratamento, recomenda-se orientar o paciente quanto aos seguintes cuidados:
+
+● Utilizar a medicação exatamente conforme prescrição médica;
+
+● Não interromper o tratamento por conta própria, mesmo que ocorra melhora clínica das lesões;
+
+● Comparecer às consultas de acompanhamento nas datas agendadas;
+
+● Informar imediatamente ao serviço de saúde o aparecimento de efeitos adversos relacionados aos medicamentos;
+
+● Manter adequada higiene das lesões, conforme orientação da equipe de saúde;
+
+● Evitar manipular ou traumatizar as lesões;
+
+● Manter as lesões protegidas quando indicado;
+
+● Procurar atendimento imediatamente em caso de piora clínica ou surgimento de novas lesões;
+
+● Comunicar à equipe de saúde caso ocorram sintomas sistêmicos, como febre persistente, alterações respiratórias, alterações visuais ou sintomas neurológicos.
+
+Também deverão ser reforçadas as medidas de prevenção da transmissão zoonótica, especialmente quando houver contato com felinos suspeitos ou confirmados para esporotricose, orientando o paciente quanto à necessidade de avaliação veterinária dos animais e às medidas de proteção durante o manejo.
+
+### 9.5.5 Situações que Exigem Reavaliação Médica Imediata
+
+O paciente deverá ser reavaliado imediatamente quando apresentar qualquer uma das seguintes situações:
+
+● Surgimento de novas lesões durante o tratamento;
+
+● Aumento do número ou do tamanho das lesões previamente existentes;
+
+● Persistência ou agravamento da linfangite;
+
+● Febre persistente;
+
+● Mal-estar importante ou perda ponderal;
+
+● Sintomas respiratórios, como tosse ou dispneia;
+
+● Sintomas neurológicos;
+
+● Alterações oculares;
+
+● Suspeita de acometimento de mucosas;
+
+● Suspeita de efeitos adversos relacionados ao tratamento antifúngico, especialmente sinais sugestivos de hepatotoxicidade, como icterícia, colúria, dor abdominal persistente, náuseas ou vômitos;
+
+● Baixa adesão ao tratamento ou abandono do acompanhamento.
+
+Nessas situações, deverá ser reavaliada a necessidade de investigação complementar, ajuste terapêutico, repetição dos exames laboratoriais ou encaminhamento para serviço especializado.
+
+### 9.5.6 Pacientes Imunossuprimidos
+
+Pacientes imunossuprimidos apresentam maior risco para desenvolvimento de formas disseminadas e extracutâneas da esporotricose, devendo receber avaliação clínica ampliada.
+
+Nesses pacientes recomenda-se:
+
+● Investigação criteriosa de manifestações sistêmicas;
+
+● Avaliação de possível acometimento ocular, pulmonar, osteoarticular e neurológico;
+
+● Realização da avaliação laboratorial prevista neste protocolo;
+
+● Acompanhamento clínico mais frequente, conforme avaliação médica;
+
+● Encaminhamento para serviço especializado quando houver suspeita de formas graves ou necessidade de tratamento específico.
+
+### 9.5.7 Critérios para Encaminhamento
+
+Deverá ser considerada avaliação especializada nas seguintes situações:
+
+● Suspeita de esporotricose extracutânea;
+
+● Acometimento ocular;
+
+● Acometimento pulmonar;
+
+● Acometimento osteoarticular;
+
+● Acometimento do sistema nervoso central;
+
+● Formas cutâneas disseminadas;
+
+● Gestantes com necessidade de terapêutica específica;
+
+● Crianças ou pacientes com condições clínicas que demandem avaliação especializada;
+
+● Falha terapêutica;
+
+● Intolerância ou contraindicação ao itraconazol;
+
+● Pacientes com imunossupressão importante;
+
+● Dúvidas diagnósticas ou necessidade de investigação complementar.
+
+### 9.6 CRITÉRIOS DE CURA CLÍNICA
+
+A definição da cura clínica deverá basear-se na avaliação conjunta dos aspectos clínicos e evolutivos da doença.
+
+Considera-se cura clínica quando houver:
+
+● cicatrização completa de todas as lesões cutâneas;
+
+● ausência de novas lesões;
+
+● desaparecimento dos sinais inflamatórios;
+
+● resolução completa da linfangite, quando presente;
+
+● regressão dos cordões linfáticos;
+
+● ausência de sinais de atividade da doença.
+
+Na forma linfocutânea, além da cicatrização das lesões, é indispensável que ocorra resolução completa da linfangite. Mesmo após a resolução clínica das lesões, o tratamento deverá ser mantido pelo período recomendado pelo protocolo terapêutico vigente, conforme avaliação médica. A suspensão da medicação somente deverá ocorrer após avaliação do profissional responsável pelo acompanhamento do paciente.
+
+### 9.7 CRITÉRIOS PARA ENCERRAMENTO DO CASO
+
+Após confirmação da cura clínica e conclusão do tratamento, o caso poderá ser encerrado.
+
+Antes do encerramento deverão ser verificados:
+
+● resolução completa das manifestações clínicas;
+
+● conclusão do tratamento antifúngico;
+
+● registro da evolução final no prontuário eletrônico;
+
+● registro fotográfico final, quando possível;
+
+● atualização dos exames complementares, quando indicados;
+
+● registro do desfecho clínico.
+
+Nos casos notificados, a Vigilância Epidemiológica deverá ser comunicada para atualização do desfecho no sistema oficial de informação, conforme fluxo municipal vigente.
+
+Quando houver investigação ambiental ou animal relacionada ao caso humano, a Vigilância Ambiental deverá ser informada sobre o encerramento para atualização das ações de vigilância e controle.
+
+## 10. ANEXOS
 
 ANEXO I - FICHA DE NOTIFICAÇÃO/INVESTIGAÇÃO INDIVIDUAL (GODATA).
 
 [Download PDF](https://github.com/user-attachments/files/22749038/ficha.godata.-.esporotricose.humana.1.1.pdf)
 
-## REFERÊNCIAS BIBLIOGRÁFICAS
+## 11. REFERÊNCIAS BIBLIOGRÁFICAS
 
 BRASIL. Ministério da Saúde. Secretaria de Vigilância em Saúde e Ambiente. Guia de Vigilância em Saúde: volume único. 6. ed. Brasília: Ministério da Saúde, 2024. Disponível em: https://www.gov.br/saude/pt-br. Acesso em: junho de 2025.
 
