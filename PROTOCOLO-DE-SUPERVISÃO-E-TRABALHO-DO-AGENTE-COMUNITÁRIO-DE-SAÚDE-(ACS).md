@@ -1,164 +1,315 @@
-**APRESENTAÇÃO**
+PROTOCOLO DE SUPERVISÃO E TRABALHO DO AGENTE COMUNITÁRIO DE SAÚDE (ACS)
+
+Protocolo: 06/2026
+
+Data de Aprovação em Câmara Técnica: 18/09/2026
+
+ARAQUARI/SC, 2026.
+
+PREFEITURA MUNICIPAL DE ARAQUARI
+
+PREFEITO
+
+LUDGERO JASPER JUNIOR
+
+SECRETÁRIO MUNICIPAL DE SAÚDE
+
+VALMIR JOSÉ SANTHIAGO JUNIOR
+
+COORDENADORA DA ENFERMAGEM
+
+ANA PAULA DOS REIS
+
+DIRETOR DE ATENÇÃO BÁSICA:
+
+IGOR DANIEL MELLO DOS SANTOS
+
+ENFERMEIRA COORDENADORA DO PACS
+
+SUZANA CZORNEI
+
+ATUALIZADO 2026
+
+LISTA DE ABREVIATURAS E SIGLA
+
+AB		Atenção Básica
+
+ACE		Agente de Combate a Endemias
+
+ACS		Agente Comunitário de Saúde
+
+APS		Atenção Primária à Saúde
+
+CLT		Consolidação das Leis do Trabalho
+
+CNES		Cadastro Nacional de Estabelecimentos de Saúde
+
+ESF		Equipes de Saúde da Família
+
+IRA		Infecção Respiratória Aguda 
+
+IST’s		Infecções Sexualmente Transmissíveis
+
+MS		Ministério da Saúde
+
+PNAB		Política Nacional de Atenção Básica
+
+RAS		Rede de Atenção à Saúde
+
+RN		Recém-Nascido
+
+SMS		Secretaria Municipal de Saúde
+
+SUS		Sistema Único de Saúde
+
+UBS		Unidades Básicas de Saúde
+
+VD		Visitas Domiciliares
+
+### **APRESENTAÇÃO**
 
 O Manual de Supervisão do Agente Comunitário de Saúde (ACS) do município de Araquari/SC passou por diversas atualizações ao longo dos anos, acompanhando as publicações, orientações e notas técnicas. No entanto, com as mudanças no sistema de informação da Atenção Básica (AB) e na Política Nacional de Atenção Básica (PNAB) – estabelecida pela Portaria MS/GM nº 2.436, de 21 de setembro de 2017 – e a vinculação a novas diretrizes e protocolos do Ministério da Saúde no âmbito da Atenção Primária à Saúde (APS), o trabalho do ACS passou por transformações ainda mais significativas.
 
 Diante desse cenário, essas mudanças foram consolidadas neste novo Manual, que busca alinhar as diretrizes às novas exigências do Sistema Único de Saúde (SUS). Este documento tem como principal objetivo orientar o processo de trabalho dos ACS e sua supervisão, oferecendo diretrizes para a atuação desses profissionais. No entanto, as orientações aqui apresentadas não esgotam as discussões sobre o papel do ACS na Atenção Primária, uma vez que cada gestor municipal tem autonomia para organizar o trabalho conforme a realidade e as necessidades locais.
 
-**1 ATENÇÃO PRIMÁRIA À SAÚDE**
+### **1 ATENÇÃO PRIMÁRIA À SAÚDE**
 
 A APS é a principal porta de entrada dos usuários na Rede que compõem o SUS. A PNAB tem como princípios e diretrizes: promover um conjunto de ações de saúde, no âmbito individual e coletivo, que abrange a promoção e a proteção da saúde, a prevenção de agravos, o diagnóstico, o tratamento, a reabilitação, a redução de danos e a manutenção da saúde, com o objetivo de desenvolver uma atenção integral, que impacte na situação de saúde e autonomia das pessoas e nos determinantes e condicionantes de saúde das coletividades (Brasil, 2017).
 
 A portaria nº 2.436, de 21 de setembro de 2017, que aprova a PNAB, com vistas à revisão da regulamentação de implantação e operacionalização vigentes, no âmbito do SUS, estabelecendo-se as diretrizes para a organização do componente Atenção Básica, na Rede de Atenção à Saúde (RAS). Estas, por sua vez, constituem-se em arranjos organizativos, formados por ações e serviços de saúde, com diferentes configurações tecnológicas e missões assistenciais, articulados de forma complementar e com base territorial (Brasil, 2017; 2020). 
 
-Considerando que a Saúde da Família é uma estratégia prioritária para a expansão e consolidação da APS, as Equipes de Saúde da Família (ESF), por sua vez, visam à reorganização da APS, como planejamento para a expansão, qualificação e consolidação, por favorecer uma reorientação do processo de trabalho com maior potencial de ampliar a resolutividade e impactar na situação de saúde das pessoas e coletividades, além de propiciar uma importante relação custo-efetividade (Brasil, 2017).
+Considerando que a Saúde da Família é uma estratégia prioritária para a expansão e consolidação da APS, as Equipes de Saúde da Família (ESF), por sua vez, visam à reorganização da APS, como planejamento para a expansão, qualificação e consolidação, por favorecer uma reorientação do processo de trabalho com maior potencial de ampliar a resolutividade e impactar na situação de saúde das pessoas e coletividades, além de propiciar uma importante relação custo-efetividade (Brasil, 2017). O Agente Comunitário de Saúde (ACS) desempenha um papel essencial na dinâmica de trabalho e como integrante da Estratégia da Saúde da Família, atuando na promoção da saúde e na prevenção de doenças ao estabelecer vínculos com a comunidade, integrando-se à equipe multiprofissional e fortalecendo os serviços oferecidos pela Atenção Primária à Saúde (APS).
 
+### 1.1 Atribuições dos Agentes Comunitários de Saúde de acordo com a Portaria número 2.436, de 21/09/2017 e Lei nº 11350 de 05/10/2006 e atualizado pela Lei n° 13.595 de 05/01/2018.
 
-**1.1 ATRIBUIÇÕES DOS AGENTES COMUNITÁRIOS DE SAÚDE E AGENTE DE COMBATE A ENDEMIAS DE ACORDO COM A PORTARIA NÚMERO 2.436, DE 21/09/2017 (BRASIL, 2017).**
+a) Atribuições Comuns a todos os membros das Equipes que atuam na Atenção Básica, incluindo o agente comunitário de saúde.
 
+I - Participar do processo de territorialização e mapeamento da área de atuação da equipe, identificando grupos, famílias e indivíduos expostos a riscos e vulnerabilidades;
 
-Seguindo o pressuposto que a AB e Vigilância em Saúde devem se unir para identificação dos problemas de saúde nos territórios e o planejamento de estratégias de intervenção clínica e sanitária mais efetivas e eficazes, orienta-se que as atividades específicas dos ACS e Agente de Combate a Endemias (ACE) devem ser integradas. Assim, além das atribuições comuns a todos os profissionais da equipe de AB.
+II - Cadastrar e manter atualizado o cadastramento e outros dados de saúde das famílias e dos indivíduos no sistema de informação da Atenção Básica vigente, utilizando as informações sistematicamente para a análise da situação de saúde, considerando as características sociais, econômicas, culturais, demográficas e epidemiológicas do território, priorizando as situações a serem acompanhadas no planejamento local;
 
-**a) Atribuições comuns do Agentes Comunitários de Saúde e Agente de Combate a Endemias:**
+III - Realizar o cuidado integral à saúde da população adscrita, prioritariamente no âmbito da Unidade Básica de Saúde, e quando necessário, no domicílio e demais espaços comunitários (escolas, associações, entre outros), com atenção especial às populações que apresentem necessidades específicas (em situação de rua, em medida socioeducativa, privada de liberdade, ribeirinha, fluvial, etc.).
+
+IV - Realizar ações de atenção à saúde conforme a necessidade de saúde da população local, bem como aquelas previstas nas prioridades, protocolos, diretrizes clínicas e terapêuticas, assim como, na oferta nacional de ações e serviços essenciais e ampliados da AB;
+
+V. Garantir a atenção à saúde da população adscrita, buscando a integralidade por meio da realização de ações de promoção, proteção e recuperação da saúde, prevenção de doenças e agravos e da garantia de atendimento da demanda espontânea, da realização das ações programáticas, coletivas e de vigilância em saúde, e incorporando diversas racionalidades em saúde, inclusive Práticas Integrativas e Complementares;
+
+VI. Participar do acolhimento dos usuários, proporcionando atendimento humanizado, realizando classificação de risco, identificando as necessidades de intervenções de cuidado, responsabilizando-se pela continuidade da atenção e viabilizando o estabelecimento do vínculo;
+
+VII. Responsabilizar-se pelo acompanhamento da população adscrita ao longo do tempo no que se refere às múltiplas situações de doenças e agravos, e às necessidades de cuidados preventivos, permitindo a longitudinalidade do cuidado; VIII. Praticar cuidado individual, familiar e dirigido a pessoas, famílias e grupos sociais, visando propor intervenções que possam influenciar os processos saúde-doença individual, das coletividades e da própria comunidade; 
+
+IX. Responsabilizar-se pela população adscrita mantendo a coordenação do cuidado mesmo quando necessita de atenção em outros pontos de atenção do sistema de saúde;
+
+X. Utilizar o Sistema de Informação da Atenção Básica vigente para registro das ações de saúde na AB, visando subsidiar a gestão, planejamento, investigação clínica e epidemiológica, e à avaliação dos serviços de saúde;
+
+XI. Contribuir para o processo de regulação do acesso a partir da Atenção Básica, participando da definição de fluxos assistenciais na RAS, bem como da elaboração e implementação de protocolos e diretrizes clínicas e terapêuticas para a ordenação desses fluxos;
+
+XII. Realizar a gestão das filas de espera, evitando a prática do encaminhamento desnecessário, com base nos processos de regulação locais (referência e contrarreferência), ampliando-a para um processo de compartilhamento de casos e acompanhamento longitudinal de responsabilidade das equipes que atuam na atenção básica; 
+
+XIII. Prever nos fluxos da RAS entre os pontos de atenção de diferentes configurações tecnológicas a integração por meio de serviços de apoio logístico, técnico e de gestão, para garantir a integralidade do cuidado; 
+
+XIV. Instituir ações para segurança do paciente e propor medidas para reduzir os riscos e diminuir os eventos adversos; 
+
+XV. Alimentar e garantir a qualidade do registro das atividades nos sistemas de informação da Atenção Básica, conforme normativa vigente;
+
+XVI. Realizar busca ativa e notificar doenças e agravos de notificação compulsória, bem como outras doenças, agravos, surtos, acidentes, violências, situações sanitárias e ambientais de importância local, considerando essas ocorrências para o planejamento de ações de prevenção, proteção e recuperação em saúde no território; 
+
+XVII. Realizar busca ativa de internações e atendimentos de urgência/emergência por causas sensíveis à Atenção Básica, a fim de estabelecer estratégias que ampliem a resolutividade e a longitudinalidade pelas equipes que atuam na AB;
+
+XVIII. Realizar visitas domiciliares e atendimentos em domicílio às famílias e pessoas em residências, Instituições de Longa Permanência (ILP), abrigos, entre outros tipos de moradia existentes em seu território, de acordo com o planejamento da equipe, necessidades e prioridades estabelecidas;
+
+XIX. Realizar atenção domiciliar a pessoas com problemas de saúde controlados/compensados com algum grau de dependência para as atividades da vida diária e que não podem se deslocar até a Unidade Básica de Saúde;
+
+XX. Realizar trabalhos interdisciplinares e em equipe, integrando áreas técnicas, profissionais de diferentes formações e até mesmo outros níveis de atenção, buscando incorporar práticas de vigilância, clínica ampliada e matriciamento ao processo de trabalho cotidiano para essa integração (realização de consulta compartilhada reservada aos profissionais de nível superior, construção de Projeto Terapêutico Singular, trabalho com grupos, entre outras estratégias, em consonância com as necessidades e demandas da população)
+
+XXI. Participar de reuniões de equipes a fim de acompanhar e discutir em conjunto o planejamento e avaliação sistemática das ações da equipe, a partir da utilização dos dados disponíveis, visando a readequação constante do processo de trabalho;
+
+XXII. Articular e participar das atividades de educação permanente e educação continuada;
+
+XXIII. Realizar ações de educação em saúde à população adstrita, conforme planejamento da equipe e utilizando abordagens adequadas às necessidades deste público;
+
+XXIV. Participar do gerenciamento dos insumos necessários para o adequado funcionamento da UBS;
+
+XIV. Promover a mobilização e a participação da comunidade, estimulando conselhos/colegiados, constituídos de gestores locais, profissionais de saúde e usuários, viabilizando o controle social na gestão da Unidade Básica de Saúde;
+
+XXV. Identificar parceiros e recursos na comunidade que possam potencializar ações intersetoriais;
+
+XXVI. Acompanhar e registrar no Sistema de Informação da Atenção Básica e no mapa de acompanhamento do Programa Bolsa Família (PBF), e/ou outros programas sociais equivalentes, às condicionalidades de saúde das famílias beneficiárias; e XXVII. Realizar outras ações e atividades, de acordo com as prioridades locais, definidas pelo gestor local.
+
+b) Atribuições comuns do Agentes Comunitários de Saúde e Agente de Combate a Endemias conforme Lei nº 11350 de 05/10/2006 e atualizado pela Lei n° 13.595 de 05/01/2018.
+
+Seguindo o pressuposto que a AB e Vigilância em Saúde devem se unir para identificação dos problemas de saúde nos territórios e o planejamento de estratégias de intervenção clínica e sanitária mais efetivas e eficazes, orienta-se que as atividades específicas dos ACS e Agente de Combate a Endemias (ACE) devem ser integradas.
 
 I. Realizar diagnóstico demográfico, social, cultural, ambiental, epidemiológico e sanitário do território em que atuam, contribuindo para o processo de territorialização e mapeamento da área de atuação da equipe;
 
-II. Desenvolver atividades de promoção da saúde, de prevenção de doenças e agravos, em especial aqueles mais prevalentes no território, e de vigilância em saúde, por meio de Visitas Domiciliares (VD) regulares e de ações educativas individuais e coletivas, na Unidades Básicas de Saúde (UBS), no domicílio e outros espaços da comunidade, incluindo a investigação epidemiológica de casos suspeitos de doenças e agravos junto a outros profissionais da equipe quando necessário; 
+II. Desenvolver atividades de promoção da saúde, de prevenção de doenças e agravos, em especial aqueles mais prevalentes no território, e de vigilância em saúde, por meio de Visitas Domiciliares (VD) regulares e de ações educativas individuais e coletivas, na Unidades Básicas de Saúde (UBS), no domicílio e outros espaços da comunidade, incluindo a investigação epidemiológica de casos suspeitos de doenças e agravos junto a outros profissionais da equipe quando necessário;
 
-III. Realizar VD com periodicidade estabelecida no planejamento da equipe e conforme as necessidades de saúde da população, para o monitoramento da situação das famílias e indivíduos do território, com especial atenção às pessoas com agravos e condições que necessitem de maior número de VD; 
+III. Realizar VD com periodicidade estabelecida no planejamento da equipe e conforme as necessidades de saúde da população, para o monitoramento da situação das famílias e indivíduos do território, com especial atenção às pessoas com agravos e condições que necessitem de maior número de VD;
 
-IV. Identificar e registrar situações que interfiram no curso das doenças ou que tenham importância epidemiológica relacionada aos fatores ambientais, realizando, quando necessário, bloqueio de transmissão de doenças infecciosas e agravos; 
+IV. Identificar e registrar situações que interfiram no curso das doenças ou que tenham importância epidemiológica relacionada aos fatores ambientais, realizando, quando necessário, bloqueio de transmissão de doenças infecciosas e agravos;
 
-VI. Identificar casos suspeitos de doenças e agravos, encaminhar os usuários para a unidade de saúde de referência, registrar e comunicar o fato à autoridade de saúde responsável pelo território; 
+VI. Identificar casos suspeitos de doenças e agravos, encaminhar os usuários para a unidade de saúde de referência, registrar e comunicar o fato à autoridade de saúde responsável pelo território;
 
-VIII. Conhecer o funcionamento das ações e serviços do seu território e orientar as pessoas quanto à utilização dos serviços de saúde disponíveis; 
+VIII. Conhecer o funcionamento das ações e serviços do seu território e orientar as pessoas quanto à utilização dos serviços de saúde disponíveis;
 
 IX. Estimular a participação da comunidade nas políticas públicas voltadas para a área da saúde;
 
-X. Identificar parceiros e recursos na comunidade que possam potencializar ações intersetoriais de relevância para a promoção da qualidade de vida da população, como ações e programas de educação, esporte e lazer, assistência social, entre outros; 
+X. Identificar parceiros e recursos na comunidade que possam potencializar ações intersetoriais de relevância para a promoção da qualidade de vida da população, como ações e programas de educação, esporte e lazer, assistência social, entre outros;
 
 XI. Exercer outras atribuições que lhes sejam atribuídas por legislação específica da categoria, ou outra normativa instituída pelo gestor federal, municipal ou do Distrito Federal.
 
-O ACS e o ACE realizarão atividades de forma integrada, desenvolvendo mobilizações sociais por meio da Educação Popular em Saúde, dentro de sua área geográfica de atuação, especialmente nas seguintes situações: 
+O ACS e o ACE realizarão atividades de forma integrada, desenvolvendo mobilizações sociais por meio da Educação Popular em Saúde, dentro de sua área geográfica de atuação, especialmente nas seguintes situações:
 
-I - na orientação da comunidade quanto à adoção de medidas simples de manejo ambiental para o controle de vetores, de medidas de proteção individual e coletiva e de outras ações de promoção de saúde, para a prevenção de doenças infecciosas, zoonoses, doenças de transmissão vetorial e agravos causados por animais peçonhentos; 
+I - na orientação da comunidade quanto à adoção de medidas simples de manejo ambiental para o controle de vetores, de medidas de proteção individual e coletiva e de outras ações de promoção de saúde, para a prevenção de doenças infecciosas, zoonoses, doenças de transmissão vetorial e agravos causados por animais peçonhentos;
 
-II - no planejamento, na programação e no desenvolvimento de atividades de vigilância em saúde, de forma articulada com as equipes de saúde da família; 
+II - no planejamento, na programação e no desenvolvimento de atividades de vigilância em saúde, de forma articulada com as equipes de saúde da família;
 
-III - na identificação e no encaminhamento, para a unidade de saúde de referência, de situações que, relacionadas a fatores ambientais, interfiram no curso de doenças ou tenham importância epidemiológica; 
+III - na identificação e no encaminhamento, para a unidade de saúde de referência, de situações que, relacionadas a fatores ambientais, interfiram no curso de doenças ou tenham importância epidemiológica;
 
-IV - na realização de campanhas ou de mutirões para o combate à transmissão de doenças infecciosas e a outros agravos. 
+IV - na realização de campanhas ou de mutirões para o combate à transmissão de doenças infecciosas e a outros agravos.
 
-b) Competências e atribuições do ACS de acordo com a Lei nº 13.595, de 5 janeiro de 2018 e as necessidades levantadas pela gestão do município. Os ACS são pessoas selecionadas dentro do próprio contexto comunitário para atuar junto à população, conforme preconizado pela Lei 10.671, de 25 de outubro de 2013:
+c) Atribuições do Agente Comunitário de Saúde conforme Portaria nº 2436 de 21/09/2017 (PNAB).
 
-"Art.2º residir na área da comunidade distrital em que atuar, desde a data da publicação do edital do processo seletivo público, salvo nos casos em que adquirir imóvel residencial, até que surja vaga em sua área de residência, ou nas hipóteses de haver conflitos com a comunidade na área de sua atuação que possa colocar em risco sua vida e/ou incolumidade física” (Brasil, 2013).
+I - Trabalhar com adscrição de indivíduos e famílias em base geográfica definida e cadastrar todas as pessoas de sua área, mantendo os dados atualizados no sistema de informação da Atenção Básica vigente, utilizando-os de forma sistemática, com apoio da equipe, para a análise da situação de saúde, considerando as características sociais, econômicas, culturais, demográficas e epidemiológicas do território, e priorizando as situações a serem acompanhadas no planejamento local;
 
-Acredita-se que, por ser parte da comunidade em que vive e para quem trabalha, o ACS compartilha o mesmo contexto social e cultural e, desta forma, conhece melhor as suas necessidades (Silva; Dalmaso, 2002).
+II - Utilizar instrumentos para a coleta de informações que apoiem no diagnóstico demográfico e sociocultural da comunidade;
 
+III - Registrar, para fins de planejamento e acompanhamento das ações de saúde, os dados de nascimentos, óbitos, doenças e outros agravos à saúde, garantido o sigilo ético;
+
+IV - Desenvolver ações que busquem a integração entre a equipe de saúde e a população adscrita à UBS, considerando as características e as finalidades do trabalho de acompanhamento de indivíduos e grupos sociais ou coletividades; 
+
+V - Informar os usuários sobre as datas e horários de consultas e exames agendados; 
+
+VI - Participar dos processos de regulação a partir da Atenção Básica para acompanhamento das necessidades dos usuários no que diz respeito à agendamentos ou desistências de consultas e exames solicitados;
+
+VII - Exercer outras atribuições que lhes sejam atribuídas por legislação específica da categoria, ou outra normativa instituída pelo gestor federal, municipal ou do Distrito Federal. 
+
+Poderão ser consideradas, ainda, atividades do Agente Comunitário de Saúde, a serem realizadas em caráter excepcional, assistidas por profissional de saúde de nível superior, membro da equipe, após treinamento específico e fornecimento de equipamentos adequados, em sua base geográfica de atuação, encaminhando o paciente para a unidade de saúde de referência. A implantação dessas atividades depende dos protocolos estabelecidos pelo município, processo que está em construção devido ao fato de muitos ACS já terem concluído o curso Técnico em Saúde com A Gente, enquanto outros ainda estão em formação, tais procedimentos abaixo ainda não estão implantados no nosso município.
+
+I - Aferir a pressão arterial, inclusive no domicílio, com o objetivo de promover saúde e prevenir doenças e agravos; (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+II - Realizar a medição da glicemia capilar, inclusive no domicílio, para o acompanhamento dos casos diagnosticados de diabetes mellitus e segundo projeto terapêutico prescrito pelas equipes que atuam na Atenção Básica; (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+III - aferição da temperatura axilar, durante a visita domiciliar; (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+IV - Realizar técnicas limpas de curativo, que são realizadas com material limpo, água corrente ou soro fisiológico e cobertura estéril, com uso de coberturas passivas, que somente cobre a ferida; (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+V - Indicar a necessidade de internação hospitalar ou domiciliar, mantendo a responsabilização pelo acompanhamento da pessoa; (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+VI - Planejar, gerenciar e avaliar as ações desenvolvidas pelos ACS e ACE em conjunto com os outros membros da equipe; (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+VII - Exercer outras atribuições que sejam de responsabilidade na sua área de atuação. (para os ACS que concluíram o curso Técnico em Saúde com Agente);
+
+c) Atribuições do Agente Comunitário de Saúde conforme Lei nº 11350 de 05/10/2006 e atualizado pela Lei n° 13.595 de 05/01/2018.
+
+I. Trabalhar com adscrição de indivíduos e famílias em base geográfica definida e cadastrar e domiciliar TODAS as pessoas de sua área de abrangência, mantendo os dados atualizados no sistema de informação da AB vigente, utilizando-os de forma sistemática, com apoio da equipe, para a análise da situação de saúde, considerando as características sociais, econômicas, culturais, demográficas e epidemiológicas do território, e priorizando as situações a serem acompanhadas no planejamento local;
+
+II. Utilizar instrumentos para a coleta de informações para apoiar no diagnóstico demográfico e sociocultural da comunidade;
+
+III. Registrar, para fins de planejamento e acompanhamento das ações de saúde, os dados de nascimentos, óbitos, doenças e outros agravos à saúde, garantido o sigilo ético;
+
+IV. Desenvolver ações que busquem a integração entre a equipe de saúde e a população adscrita à UBS, considerando as características e as finalidades do trabalho de acompanhamento de indivíduos e grupos sociais ou coletividades;
+
+V. Informar os usuários sobre as datas e horários de consultas e exames agendados;
+
+VI. Participar dos processos de regulação a partir da AB para acompanhamento das necessidades dos usuários no que diz respeito à agendamentos ou desistências de consultas e exames solicitados;
+
+VIII- Realizar o detalhamento das VD com coleta e registro de dados relativos a suas atribuições, para fim exclusivo de controle e planejamento das ações de saúde;
+
+IX - Realizar a mobilização da comunidade e o estímulo à participação nas políticas públicas voltadas para as áreas de saúde e socioeducacional;
+
+X - Realizar VD regulares e periódicas para acolhimento e acompanhamento:
+
+a) da gestante, no pré-natal, no parto e no puerpério;
+
+b) da lactante, nos seis meses seguintes ao parto;
+
+c) da criança, verificando seu estado vacinal e a evolução de seu peso e de sua altura;
+
+d) do adolescente, identificando suas necessidades e motivando sua participação em ações de educação em saúde, em conformidade com o previsto na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) (Brasil, 1990);
+
+e) Da pessoa idosa, desenvolvendo ações de promoção de saúde e de prevenção de quedas e acidentes domésticos e motivando sua participação em atividades físicas e coletivas;
+
+f) Da pessoa em sofrimento psíquico;
+
+g) Da pessoa com dependência química de álcool, de tabaco ou de outras drogas;
+
+h) Da pessoa com sinais ou sintomas de alteração na cavidade bucal;
+
+i) Dos grupos homossexuais e transexuais, desenvolvendo ações de educação para promover a saúde e prevenir doenças;
+
+j) Da mulher e do homem, desenvolvendo ações de educação para promover a saúde e prevenir doenças;
+
+V - realização de VD regulares e periódicas para identificação e acompanhamento:
+
+a) De situações de risco à família;
+
+b) De grupos de risco com maior vulnerabilidade social, por meio de ações de promoção da saúde, de prevenção de doenças e de educação em saúde;
+
+c) Do estado vacinal da gestante, da pessoa idosa e da população de risco, conforme sua vulnerabilidade e em consonância com o previsto no calendário nacional de vacinação;
+
+VI - Realizar o acompanhamento das condicionalidades de programas sociais, em parceria com os Centros de Referência de Assistência Social (CRAS).
 O ACS tem como atribuição o exercício de atividades de prevenção de doenças e de promoção da saúde, a partir dos referenciais da Educação Popular em Saúde, mediante ações domiciliares ou comunitárias, individuais ou coletivas, desenvolvidas em conformidade com as diretrizes do SUS que normatizam a saúde preventiva e a atenção básica em saúde, com objetivo de ampliar o acesso da comunidade assistida às ações e aos serviços de informação, de saúde, de promoção social e de proteção da cidadania, sob supervisão do gestor municipal, distrital, estadual ou federal.
 
 Para fins desta Lei, entende-se por Educação Popular em Saúde as práticas político-pedagógicas que decorrem das ações voltadas para a promoção, a proteção e a recuperação da saúde, estimulando o autocuidado, a prevenção de doenças e a promoção da saúde individual e coletiva a partir do diálogo sobre a diversidade de saberes culturais, sociais e científicos e a valorização dos saberes populares, com vistas à ampliação da participação popular no SUS e ao fortalecimento do vínculo entre os trabalhadores da saúde e os usuários do SUS.
 
 No modelo de atenção em saúde fundamentado na assistência multiprofissional em saúde da família, é considerada atividade precípua do ACS, em sua área geográfica de atuação, a realização de VD rotineiras, casa a casa, para a busca de pessoas com sinais ou sintomas de doenças agudas ou crônicas, de agravos ou de eventos de importância para a saúde pública e consequente encaminhamento para a unidade de saúde de referência.
 
-I. Trabalhar com adscrição de indivíduos e famílias em base geográfica definida e cadastrar e domiciliar TODAS as pessoas de sua área de abrangência, mantendo os dados atualizados no sistema de informação da AB vigente, utilizando-os de forma sistemática, com apoio da equipe, para a análise da situação de saúde, considerando as características sociais, econômicas, culturais, demográficas e epidemiológicas do território, e priorizando as situações a serem acompanhadas no planejamento local; 
+Os ACS são pessoas selecionadas dentro do próprio contexto comunitário para atuar junto à população, conforme preconizado Lei nº 11350 de 05/10/2006 e atualizado pela Lei n° 13.595 de 05/01/2018.
 
-II. Utilizar instrumentos para a coleta de informações para apoiar no diagnóstico demográfico e sociocultural da comunidade; 
-
-III. Registrar, para fins de planejamento e acompanhamento das ações de saúde, os dados de nascimentos, óbitos, doenças e outros agravos à saúde, garantido o sigilo ético; 
-
-IV. Desenvolver ações que busquem a integração entre a equipe de saúde e a população adscrita à UBS, considerando as características e as finalidades do trabalho de acompanhamento de indivíduos e grupos sociais ou coletividades; 
-
-V. Informar os usuários sobre as datas e horários de consultas e exames agendados; 
-
-VI. Participar dos processos de regulação a partir da AB para acompanhamento das necessidades dos usuários no que diz respeito à agendamentos ou desistências de consultas e exames solicitados; 
-
-VIII- Realizar o detalhamento das VD com coleta e registro de dados relativos a suas atribuições, para fim exclusivo de controle e planejamento das ações de saúde; 
-
-IX - Realizar a mobilização da comunidade e o estímulo à participação nas políticas públicas voltadas para as áreas de saúde e socioeducacional; 
-
-X - Realizar VD regulares e periódicas para acolhimento e acompanhamento: 
-
-a) da gestante, no pré-natal, no parto e no puerpério; 
-
-b) da lactante, nos seis meses seguintes ao parto; 
-
-c) da criança, verificando seu estado vacinal e a evolução de seu peso e de sua altura; 
-
-d) do adolescente, identificando suas necessidades e motivando sua participação em ações de educação em saúde, em conformidade com o previsto na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) (Brasil, 1990);
-
-e) Da pessoa idosa, desenvolvendo ações de promoção de saúde e de prevenção de quedas e acidentes domésticos e motivando sua participação em atividades físicas e coletivas; 
-
-f) Da pessoa em sofrimento psíquico; 
-
-g) Da pessoa com dependência química de álcool, de tabaco ou de outras drogas; 
-
-h) Da pessoa com sinais ou sintomas de alteração na cavidade bucal; 
-
-i) Dos grupos homossexuais e transexuais, desenvolvendo ações de educação para promover a saúde e prevenir doenças; 
-
-j) Da mulher e do homem, desenvolvendo ações de educação para promover a saúde e prevenir doenças; 
-
-V - realização de VD regulares e periódicas para identificação e acompanhamento: 
-
-a) De situações de risco à família; 
-
-b) De grupos de risco com maior vulnerabilidade social, por meio de ações de promoção da saúde, de prevenção de doenças e de educação em saúde; 
-
-c) Do estado vacinal da gestante, da pessoa idosa e da população de risco, conforme sua vulnerabilidade e em consonância com o previsto no calendário nacional de vacinação; 
-
-VI - Realizar o acompanhamento das condicionalidades de programas sociais, em parceria com os Centros de Referência de Assistência Social (CRAS). 
-
-Poderão ser consideradas, ainda, atividades do ACS, a serem realizadas em caráter excepcional, assistidas por profissional de saúde de nível superior, membro da equipe, após treinamento específico e fornecimento de equipamentos adequados, em sua base geográfica de atuação, encaminhando o paciente para a unidade de saúde de referência. A implantação dessas atividades depende dos protocolos estabelecidos pelo município, processo que está em construção devido ao fato de muitos ACS já terem concluído o curso Técnico em Saúde com Agente, enquanto outros ainda estão em formação, tais procedimentos abaixo ainda não estão implantados no nosso município.
-
-No modelo de atenção em saúde fundamentado na assistência multiprofissional em saúde da família, desde que o ACS tenha concluído curso técnico e tenha disponíveis os equipamentos adequados, são atividades do agente, em sua área geográfica de atuação, assistidas por profissional de saúde de nível superior, membro da equipe: 
-
-I. Aferir a pressão arterial, inclusive no domicílio, com o objetivo de promover saúde e prevenir doenças e agravos (para os ACS que concluíram o curso Técnico em Saúde com Agente); 
-
-II. Realizar a medição da glicemia capilar, inclusive no domicílio, para o acompanhamento dos casos diagnosticados de diabetes mellitus e segundo projeto terapêutico prescrito pelas equipes que atuam na Atenção Básica (para os ACS que concluíram o curso Técnico em Saúde com Agente); 
-
-III. Aferição da temperatura axilar, durante a VD (para os ACS que concluíram o curso Técnico em Saúde com Agente); 
-
-IV - Realizar orientação e o apoio, em domicílio, para a correta administração de medicação de paciente em situação de vulnerabilidade (para os ACS que concluíram o curso Técnico em Saúde com Agente); 
-
-V - Realizar a verificação antropométrica (para os ACS que concluíram o curso Técnico em Saúde com Agente); 
-
-IV. Planejar, gerenciar e avaliar as ações desenvolvidas pelos ACS e ACE em conjunto com os outros membros da equipe (para os ACS que concluíram o curso Técnico em Saúde com Agente); 
-
-V. Exercer outras atribuições que sejam de responsabilidade na sua área de atuação (para os ACS que concluíram o curso Técnico em Saúde com Agente). 
+"Art. 6º residir na área da comunidade distrital em que atuar, desde a data da publicação do edital do processo seletivo público, salvo nos casos em que adquirir imóvel residencial, até que surja vaga em sua área de residência, ou nas hipóteses de haver conflitos com a comunidade na área de sua atuação que possa colocar em risco sua vida e/ou incolumidade física” (Brasil, 2006). Acredita-se que, por ser parte da comunidade em que vive e para quem trabalha, o ACS compartilha o mesmo contexto social e cultural e, desta forma, conhece melhor as suas necessidades (Silva; Dalmaso, 2002).
 
 O cumprimento de horário, subordinação à chefia, compromisso com a guarda de documentos e uso dos instrumentos de trabalho, o cumprimento do desempenho do trabalho, a responsabilidade na veracidade das informações registradas nos instrumentos de trabalho são alguns dos deveres do ACS e a inconformidade é passível de sanções legais, competindo à processo administrativo, as atividades relativas à disciplina desse empregado público.
+No modelo de atenção em saúde fundamentado na assistência multiprofissional em saúde da família, são consideradas atividades do ACS compartilhadas com os demais membros da equipe, em sua área geográfica de atuação:
 
-No modelo de atenção em saúde fundamentado na assistência multiprofissional em saúde da família, são consideradas atividades do ACS compartilhadas com os demais membros da equipe, em sua área geográfica de atuação: 
+I - a participação no planejamento e no mapeamento institucional, social e demográfico;
 
-I - a participação no planejamento e no mapeamento institucional, social e demográfico; 
+II - a consolidação e a análise de dados obtidos nas visitas domiciliares;
 
-II - a consolidação e a análise de dados obtidos nas visitas domiciliares; 
+III - a realização de ações que possibilitem o conhecimento, pela comunidade, de informações obtidas em levantamentos socioepidemiológicos realizados pela equipe de saúde;
 
-III - a realização de ações que possibilitem o conhecimento, pela comunidade, de informações obtidas em levantamentos socioepidemiológicos realizados pela equipe de saúde; 
+IV - a participação na elaboração, na implementação, na avaliação e na reprogramação permanente dos planos de ação para o enfrentamento de determinantes do processo saúde-doença;
 
-IV - a participação na elaboração, na implementação, na avaliação e na reprogramação permanente dos planos de ação para o enfrentamento de determinantes do processo saúde-doença; 
+V - a orientação de indivíduos e de grupos sociais quanto a fluxos, rotinas e ações desenvolvidos no âmbito da atenção básica em saúde;
 
-V - a orientação de indivíduos e de grupos sociais quanto a fluxos, rotinas e ações desenvolvidos no âmbito da atenção básica em saúde; 
+VI - o planejamento, o desenvolvimento e a avaliação de ações em saúde;
 
-VI - o planejamento, o desenvolvimento e a avaliação de ações em saúde; 
+VII - o estímulo à participação da população no planejamento, no acompanhamento e na avaliação de ações locais em saúde.
 
-VII - o estímulo à participação da população no planejamento, no acompanhamento e na avaliação de ações locais em saúde. 
+A jornada de trabalho de quarenta horas semanais exigida para garantia do piso salarial previsto nesta lei deverá ser integralmente dedicada a ações e serviços de promoção da saúde, de vigilância epidemiológica e ambiental e de combate a endemias, em prol das famílias e comunidades assistidas, dentro dos respectivos territórios de atuação, e será distribuída em:
 
-A jornada de trabalho de quarenta horas semanais exigida para garantia do piso salarial previsto nesta lei deverá ser integralmente dedicada a ações e serviços de promoção da saúde, de vigilância epidemiológica e ambiental e de combate a endemias, em prol das famílias e comunidades assistidas, dentro dos respectivos territórios de atuação, e será distribuída em: 
+I - trinta horas semanais, para atividades externas de visitação domiciliar, execução de ações de campo, coleta de dados, orientação e mobilização da comunidade, entre outras;
 
-I - trinta horas semanais, para atividades externas de visitação domiciliar, execução de ações de campo, coleta de dados, orientação e mobilização da comunidade, entre outras; 
+II - dez horas semanais, para atividades de planejamento e avaliação de ações, detalhamento das atividades, registro de dados e formação e aprimoramento técnico.
 
-II - dez horas semanais, para atividades de planejamento e avaliação de ações, detalhamento das atividades, registro de dados e formação e aprimoramento técnico. 
+As condições climáticas da área geográfica de atuação serão consideradas na definição do horário para cumprimento da jornada de trabalho.De acordo com a Lei Federal nº 11.350, de 5 de outubro de 2006, regulamentada e alterada pela Lei nº 13.595, de 5 de janeiro de 2018, que dispõe sobre as atividades dos ACS, e em conformidade com o inciso V do art. 198 da Constituição Federal, que estabelece a organização do SUS e atribui aos ACS a função de desenvolver ações de prevenção, promoção e educação em saúde junto às comunidades, é requisito indispensável para o exercício da atividade de ACS que o profissional resida na área da comunidade em que atua, garantindo maior vínculo com a população e maior efetividade nas ações desenvolvidas.
 
-As condições climáticas da área geográfica de atuação serão consideradas na definição do horário para cumprimento da jornada de trabalho.
+Art. 6º O ACS Saúde deverá preencher os seguintes requisitos para o exercício da atividade: I - residir na área da comunidade em que atuar, desde a data da publicação do edital do processo seletivo público; II - ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de quarenta horas;  III - ter concluído o ensino médio.  § 1º Quando não houver candidato inscrito que preencha o requisito previsto no inciso III do caput deste artigo, poderá ser admitida a contratação de candidato com ensino fundamental, que deverá comprovar a conclusão do ensino médio no prazo máximo de três anos (Brasil, 2018).
 
-**2 RESPONSABILIDADE DO ACS**
+2º É vedada a atuação do ACS fora da área geográfica a que se refere o inciso I do caput deste artigo. 
 
-**2.1 USO DE UNIFORME E CRACHÁ DE IDENTIFICAÇÃO**
+§ 3º Ao ente federativo responsável pela execução dos programas relacionados às atividades do ACS compete a definição da área geográfica a que se refere o inciso I do caput deste artigo, devendo: I - observar os parâmetros estabelecidos pelo Ministério da Saúde;  II - considerar a geografia e a demografia da região, com distinção de zonas urbanas e rurais;  III - flexibilizar o número de famílias e de indivíduos a serem acompanhados, de acordo com as condições de acessibilidade local e de vulnerabilidade da comunidade assistida.  
 
-O ACS deverá utilizar em toda a sua jornada de trabalho o uniforme e crachá de identificação. Não é recomendado utilizar calçados abertos quando estiver em atividades dentro da UBS, devido ao risco de acidente com materiais perfurocortantes.
+§ 4º A área geográfica a que se refere o inciso I do caput deste artigo será alterada quando houver risco à integridade física do ACS e ou de membro de sua família decorrente de ameaça por parte de membro da comunidade onde reside e atua. 
 
-**2.2 CUIDADOS COM O TABLET**
+§ 5º Caso o ACS adquira casa própria fora da área geográfica de sua atuação, será excepcionado o disposto no inciso I do caput deste artigo e mantida sua vinculação à mesma equipe de saúde da família em que esteja atuando, podendo ser remanejado, na forma de regulamento, para equipe atuante na área onde está localizada a casa adquirida. 
+
+Diante disso, o ACS deverá formalizar a mudança de endereço junto ao setor de Gestão de Pessoas, por meio da devida atualização cadastral, bem como informar o gerente da UBS à qual está vinculado. Deverá, ainda, encaminhar ofício formal ao Diretor da APS, anexando comprovante da nova residência.
+O ACS permanecerá vinculado à equipe de origem e poderá continuar exercendo normalmente suas atribuições, mesmo residindo fora da área de atuação, conforme previsto no § 5º do art. 6º da Lei nº 11.350/2006, incluído pela Lei nº 13.595/2018.
+
+Caso o ACS manifeste interesse em ser remanejado para uma UBS situada na área de sua nova residência, deverá formalizar o pedido por meio de requerimento direcionado ao Diretor de APS, acompanhado da documentação que comprove a aquisição de imóvel residencial próprio em outra área geográfica. O pedido deve incluir, obrigatoriamente, comprovante de residência atualizado.
+
+A solicitação será avaliada pela gestão da APS, levando em consideração critérios mínimos estabelecidos, tais como: existência de vaga disponível na equipe da UBS de destino ou a necessidade de ampliação da cobertura epidemiológica naquela localidade; comprovação de residência do servidor na área de abrangência da equipe para a qual pretende ser remanejado; e a anuência fundamentada do gerente da UBS. A mudança somente será autorizada se não houver prejuízo à continuidade e à qualidade dos serviços públicos prestados na área de origem, sendo a decisão final pautada na conveniência e oportunidade administrativa, observando os princípios de eficiência, equidade e atendimento às demandas locais de saúde.
+
+Na hipótese de não haver possibilidade de remanejamento imediato, o ACS permanecerá vinculado e atuando na equipe de origem, sem prejuízo às suas atividades funcionais, até que ocorra oportunidade de transferência, em conformidade com a legislação vigente e com vistas à manutenção da qualidade do atendimento à comunidade.
+
+### **2 RESPONSABILIDADE DO ACS**
+
+#### **2.1 USO DE UNIFORME E CRACHÁ DE IDENTIFICAÇÃO**
+
+O ACS deverá utilizar em toda a sua jornada de trabalho o uniforme (jaleco, crachá de identificação, tênis com CA e/ou calçado de segurança). É proibido o uso de calçados abertos quando estiver nas atividades inerentes as atribuições do ACS, habituais de trabalho, principalmente dentro da UBS, devido ao risco de acidente com materiais perfurocortantes.
+
+#### **2.2 CUIDADOS COM O TABLET**
 
 De acordo com o termo de comodato do equipamento, fica ao responsável pelo equipamento a atribuição da guarda, zelo e conservação do tablet. O responsável compromete-se a comunicar formal e imediatamente a Secretaria Municipal de Saúde, na ocorrência de transferência, ociosidade, obsolescência, irrecuperabilidade ou avarias do bem sob sua guarda, assim como desaparecimento (dolosa ou culposamente) e furto, sendo para estes últimos necessário também o registro de Boletim de Ocorrência. 
 
@@ -166,17 +317,20 @@ O responsável compromete-se, ainda, em entregar para a Secretaria Municipal de 
 
 Não é permitido ao responsável emprestar/ceder ou dar fim diferente do uso proposto ao bem patrimonial, sob pena de responsabilidade e aplicações de sanções legais. O uso do tablet deve ser exclusivamente para fins de trabalho de interesse da Secretaria da Saúde, sendo vetado a instalação de aplicativos e acesso a outros sites de interesse pessoal.
 
-**2.3 SIGILO, DIREITO À PRIVACIDADE E CONFIDENCIALIDADE.**
+#### **2.3 SIGILO, DIREITO À PRIVACIDADE E CONFIDENCIALIDADE.**
 
-As informações coletadas dentro do domicílio são privadas dos indivíduos e de suas famílias e deverão ser tratadas de maneira ética, resguardando o sigilo e a confidencialidade assim como toda informação que o ACS venha a conhecer no exercício de suas atividades. Durante as VD nas quais existe uma maior dificuldade do usuário em manter a sua privacidade, o ACS deverá ter especial atenção na obtenção de informações, pois nem sempre existe um espaço reservado para a conversa. Estar atento a outros indivíduos que estão por perto e intervir, se necessário, com uma mudança de ambiente ou até mesmo interrompendo a visita e remarcando para outro dia. 
+As informações coletadas dentro do domicílio são privadas dos indivíduos e de suas famílias e deverão ser tratadas de maneira ética, resguardando o sigilo e a confidencialidade assim como toda informação que o ACS venha a conhecer no exercício de suas atividades, deverá seguir os preceitos da Lei Geral de Proteção de Dados nº 13.709, de 14 de agosto de 2018 (LGPD). Durante as VD nas quais existe uma maior dificuldade do usuário em manter a sua privacidade, o ACS deverá ter especial atenção na obtenção de informações, pois nem sempre existe um espaço reservado para a conversa. Estar atento a outros indivíduos que estão por perto e intervir, se necessário, com uma mudança de ambiente ou até mesmo interrompendo a visita e remarcando para outro dia. 
 
-A equipe deverá definir com precisão quais informações o ACS coletará nos casos de vigilância de agravos à saúde, para além dos dados presentes no formulário de acompanhamento. Diante das atribuições do ACS, fica claro que sua atuação não contempla acesso ou registro ao prontuário clínico do usuário. Contudo, informações relevantes trazidas em reunião de Equipe deverão ser discutidas nas reuniões de ESF, garantindo a continuidade do cuidado (Belo Horizonte, 2019).
+A equipe deverá definir com precisão quais informações o ACS coletará nos casos de vigilância de agravos à saúde, para além dos dados presentes no formulário de acompanhamento. Diante das atribuições do ACS, fica claro que sua atuação não contempla acesso ou registro ao prontuário clínico do usuário. Contudo, informações relevantes trazidas em reunião de equipe e outras demandas solicitadas, que sejam imprescindíveis para a continuidade do cuidado devem ser anotadas no prontuário do paciente. 
 
-**2.4 DEVERES E PENALIDADES**
+O ACS terá a sua disposição uma ABA no sistema de informações para “Registro de Orientação”, sem acesso às informações contidas no prontuário, nos casos de: busca ativa solicitada pela equipe técnica, acompanhamento e monitoramento de pacientes em tratamento de tuberculose, hanseníase e outras patologias de relevância epidemiológica, as anotações devem ser monitoradas pelo supervisor do profissional.
+
+
+#### **2.4 DEVERES E PENALIDADES**
 
 Segundo a Lei Complementar no. 1590, de 22 de junho de 2001 e suas alterações, que cria o cargo de ACS e, de provimento temporário e sujeito a regime estatutário especial, e dá outras providências, aplicam- se aos ACS os deveres, proibições e penalidades, de acordo com a Lei da Consolidação das Leis do Trabalho (CLT), descrito no Decreto - lei nº 5.452, de 1º de maio de 1943. Todos os regimentos trabalhistas para a classe de ACS também são baseados na lei 11.350 de 05 de outubro de 2006 e suas alterações.
 
-**2.5 PROIBIÇÕES AOS ACS**
+#### **2.5 PROIBIÇÕES AOS ACS**
 
 ● Realizar leitura e registros na ficha clínica dos usuários (CRM, 2006).
 
@@ -196,11 +350,11 @@ Segundo a Lei Complementar no. 1590, de 22 de junho de 2001 e suas alterações,
 
 ● Uso de trajes inadequados, abolindo o uso de shorts, bermudas, minissaias e roupas decotadas e calçados abertos.
 
-**2.6 DA HIERARQUIA:**
+#### **2.6 DA HIERARQUIA:**
 
 O ACS deve dirigir-se administrativamente ao enfermeiro da unidade; por sua vez o enfermeiro da unidade dirige-se à Coordenação da Atenção Primária à Saúde e/ou Enfermagem e a Coordenação da Atenção Primária à Saúde e/ou Enfermagem dirige-se ao Secretário Municipal de Saúde.
 
-**2.7 ASPECTOS ÉTICOS NO TRABALHO DO ACS**
+#### **2.7 ASPECTOS ÉTICOS NO TRABALHO DO ACS**
 
 O trabalho do ACS deve ser pautado nos princípios constitucionais que regem a administração pública, segundo art. 37 da Constituição Federal, no qual
 destacamos os princípios da legalidade, moralidade e eficiência. Pelo princípio da legalidade, o ACS atuará conforme a legislação vigente, caso contrário, será responsabilizado pelos seus atos. 
@@ -211,7 +365,7 @@ Em resumo, o trabalho do ACS envolve uma diversidade de relações estabelecidas
 
 Diante desse desafio, faz-se necessária a sistematização de normas que orientem a relação entre o ACS e usuários/famílias, pautada na ética. Dentre os princípios éticos mais relevantes para a relação entre o ACS e o usuário incluem-se o sigilo, o direito à privacidade, à confidencialidade e o respeito à autonomia (Fortes; Spinetti, 2004; Siqueira-Batista et al., 2015; Ribeiro, Gouvea; Casotti, 2017).
 
-**2.8 RESPEITO À AUTONOMIA DO USUÁRIO**
+#### **2.8 RESPEITO À AUTONOMIA DO USUÁRIO**
 
 Autonomia relaciona-se com tomada de decisão. Uma pessoa autônoma é capaz de deliberar, decidir entre as alternativas que lhe são apresentadas, podendo atuar conforme sua escolha. Para o ACS, respeitar o usuário como agente autônomo significa ser capaz de acatar o seu direito de opinião própria, de fazer escolhas e agir de acordo com seus valores e crenças, mesmo que suas opções possam discordar das indicações técnicas. 
 
@@ -219,33 +373,57 @@ A mudança de estilo de vida pressupõe previamente uma tomada de decisão que �
 
 Na abordagem persuasiva, será importante escutar as justificativas do usuário por não seguir o recomendado; orientar que situações de excesso no trabalho, comida inadequada, fumo e problemas familiares poderão ocasionar adoecimento e oferecer alternativas disponíveis na APS ou em outros equipamentos sempre considerando a limitação do usuário de horário ou o deslocamento no território.
 
-**2.9 TERRITORIZAÇÃO**
+#### **2.9 TERRITORIZAÇÃO**
 
 É atribuição de todos os integrantes de Equipe na APS, participar do processo de territorialização e mapeamento da área de atuação da equipe, identificando grupos, famílias e indivíduos expostos a riscos e vulnerabilidades. Também é atribuição da equipe, manter atualizado o cadastramento das famílias e dos indivíduos no sistema de informação indicado pelo gestor municipal e utilizar, de forma sistemática, os dados para a análise da situação de saúde, considerando as características sociais, econômicas, culturais, demográficas e epidemiológicas do território, priorizando as situações a serem acompanhadas no planejamento local de saúde. 
 
 Considerando que o cadastramento e a atualização cadastral são atribuições específicas do ACS, bem como seu conhecimento do território, essas atividades devem ser prioritariamente realizadas por esse profissional nas microáreas sob sua cobertura. Sempre que necessário alterar o território, avaliar as áreas adscritas em torno para verificar se não haverá impacto em outras equipes e outras unidades, objetivando a melhoria do acesso aos serviços para o munícipe.
 
-**2.10 PLANO DE TRABALHO DO ACS**
+#### **2.10 PLANO DE TRABALHO DO ACS**
 
 O ACS juntamente com enfermeiro e o gerente da UBS devem realizar o planejamento das atividades mensais a serem desempenhadas nas 40 horas semanais, como VD, atividade coletiva e outras atividades observadas as disposições legais da profissão na sua área de atuação (Lei Federal nº 11.350 de 05 de outubro de 2026 que foi atualizada pela Lei Federal nº 13.595 de 01 de janeiro de 2018). Conforme o inciso 2º do artigo 9º da Lei Federal nº13.595/2018, a jornada de trabalho de 40 (quarenta) horas semanais será integralmente dedicada às ações e aos serviços de promoção da saúde, de vigilância epidemiológica e ambiental e de combate a endemias em prol das famílias e das comunidades assistidas, no âmbito dos respectivos territórios de atuação, e assegurará aos ACS e ACE participação nas atividades de planejamento e avaliação de ações, de detalhamento das atividades, de registro de dados e de reuniões de Equipe. Neste plano, é preciso considerar a frequência de visita aos agravos, às atividades coletivas planejadas e outras atividades dentro ou fora da Unidade, que de alguma maneira irão interferir no número de visitas domiciliares. Poderá ser utilizada a escala mensal de atividades da Unidade para registro e monitoramento das atividades diárias.
 
-**2.11 ASSIDUIDADE E PONTUALIDADE (40 HORAS SEMANAIS):**
+#### **2.11 ASSIDUIDADE E PONTUALIDADE (40 HORAS SEMANAIS):**
 
-A assiduidade, frequência e pontualidade: refere-se ao cumprimento, sem faltas ou atrasos de 40 (quarenta) horas semanais, ressalvadas as ausências legais justificadas. Entende-se por ausências legais justificadas: até 2 (dois) dias consecutivos, em caso de falecimento do cônjuge, ascendente, descendente, irmão ou pessoa que, declarada em sua Carteira de Trabalho e Previdência Social, viva sob sua dependência econômica; até 3 (três) dias consecutivos, em virtude de casamento; por 5 (cinco) dias, em caso de nascimento defilho, no decorrer da primeira semana; pelo período de 120 (cento e vinte) dias de licença-maternidade; pelo período de 5 (cinco) dias para Licença paternidade, por 2 (duas) semanas em caso de aborto não criminoso; pelo período de 15 (quinze) dias no caso de afastamento por motivo de doença ou acidente de trabalho, mediante atestado médico e observada a legislação previdenciária; por 1 (um) dia, em cada 12 (doze) meses de trabalho, em caso de doação voluntária de sangue devidamente comprovada; até 2 (dois) dias consecutivos ou não, para o fim de se alistar eleitor, nos termos da lei respectiva; até 2 (dois) dias para acompanhar consultas médicas e exames complementares durante o período de gravidez de sua esposa ou companheira; por 1 (um) dia por ano para acompanhar filho de até 6 (seis) anos em consulta médica (CLT).
+A assiduidade, frequência e pontualidade: refere-se ao cumprimento, sem faltas ou atrasos de 40 (quarenta) horas semanais, ressalvadas as ausências legais justificadas. Entende-se por ausências legais justificadas: 
 
-**3 VISITA DOMICILIAR (VD) DO ACS**
+- Até 2 (dois) dias consecutivos, em caso de falecimento do cônjuge, ascendente, descendente, irmão ou pessoa que, declarada em sua Carteira de Trabalho e Previdência Social, viva sob sua dependência econômica; 
+
+- Até 3 (três) dias consecutivos, em virtude de casamento; 
+
+- Por 5 (cinco) dias, e[m caso de nascimento de filho, no decorr](http://www.guiatrabalhista.com.br/guia/anotacoes_desabonadoras.htm)er da primeira semana; 
+
+- Pelo período de 120 (cento e vinte) dias de licença-maternidade (Art. 137 da lei Complementar nº 117/2011 - estende-se o disposto nos artigos 135 a 136 aos parturientes ou adotantes vinculadas ao Regime geral de Previdência Social para 180 dias o período de licença maternidade.
+
+- Por período de 5 (cinco) dias para Licença paternidade, 
+
+- Por 2 (duas) semanas em caso de aborto não criminoso;
+
+- Pelo período de 15 (quinze) dias no caso de afastamento por motivo de doença ou acidente de trabalho, mediante atestado médico e observada a legislação previdenciária;
+
+- Por 1 (um) dia, em cada 12 (doze) meses de trabalho, em caso de doação voluntária de sangue devidamente comprovada;
+
+- Até 2 (dois) dias consecutivos ou não, para o fim de se alistar eleitor, nos termos da lei respectiva;
+
+- Até 2 (dois) dias para acompanhar consultas médicas e exames complementares durante o período de gravidez de sua esposa ou companheira;
+
+- Por 1 (um) dia por ano para acompanhar filho de até 6 (seis) anos em consulta médica (CLT).
+
+É responsabilidade do servidor chegar pontualmente ao local de trabalho e comunicar previamente à chefia imediata sobre a necessidade de ausência, apresentando a devida documentação comprobatória, como atestado médico ou outros motivos justificáveis, de forma a garantir o cumprimento das normas de assiduidade, frequência e pontualidade.
+
+### **3 VISITA DOMICILIAR (VD) DO ACS**
 
 A VD é a principal atividade do ACS, a mesma precisa ser devidamente planejada para o alcance dos objetivos. Quando o ACS sai da Unidade de Saúde, é necessário ter um direcionamento de onde, porque, o que levar e como abordar os usuários na comunidade (Belo Horizonte, 2019).
 
-**3.1 PLANEJAMENTO DAS VISITAS DOMICILIARES**
+#### **3.1 PLANEJAMENTO DAS VISITAS DOMICILIARES**
 
 A VD é uma forma de atenção em Saúde Coletiva voltada para o atendimento ao indivíduo e à família ou à coletividade que é prestada nos domicílios ou junto aos diversos recursos sociais locais, visando maior equidade da assistência em saúde (Ceccim; Machado, 1995).
 
 Considera-se VD quando é realizada no domicílio, com os residentes do domicílio e que gera informações. Os ACS desenvolvem um elo entre os usuários através da visita domiciliar (VD). É um momento importante e estratégico para se estabelecer e fortalecer a relação de vínculo com usuários e famílias (Baralhas; Pereira, 2011; Santos; Morais, 2011). 
 
-A VD é a oportunidade para que o profissional conheça as necessidades da família, através da escuta ativa, e os auxilie na resolução dos problemas evidenciados (Carli et al., 2014). 
+A VD é a oportunidade para que o profissional conheça as necessidades da família, através da escuta ativa, e os auxilie na resolução dos problemas evidenciados (Carli et al., 2014). O objetivo da coleta de dados da VD é obter o máximo de informações úteis que possibilite descobrir as reais necessidades de saúde da população da área de abrangência e garantir a vigilância em saúde. 
 
-O objetivo da coleta de dados da VD é obter o máximo de informações úteis que possibilite descobrir as reais necessidades de saúde da população da área de abrangência e garantir a vigilância em saúde. 
+O planejamento mensal das visitas domiciliares é essencial para a organização do processo de trabalho do Agente Comunitário de Saúde (ACS). Para esse fim, é disponibilizado ao ACS até 2 períodos de trabalho em cada mês para a elaboração do seu planejamento mensal e reorganização do fluxo de trabalho, não precisa ser realizado, necessariamente no primeiro dia do mês, estes os períodos podem ser intercalados durante o mês, também poderá utilizar 1 período (4h) para o fechamento da produção mensal para posterior entrega ao supervisor, não justifica mais períodos de fechamento se o ACS não tiver atingido o percentual mínimo de produtividade no mês.
 
 Considera-se acompanhamento dos usuários com agravos, quando o ACS conversa, observa e orienta o usuário no domicílio, verifica os respectivos cartões de controle, receita médica e medicamentos em uso. Caso o agente não consiga falar com o indivíduo com agravo, a visita será considerada, no entanto, o acompanhamento do agravo não, e o desfecho da visita do agravo deverá ser indicado como ausente. Caso o ACS não consiga localizar a família ou o usuário, a visita será lançada como ausente. Nos casos em que o ACS registar, durante três meses consecutivos, a visita como "ausente da família" ou indicar que a família não foi localizada, o mesmo deverá, em conjunto com o supervisor, planejar uma estratégia para realizar a visita à família, de acordo com as diretrizes do Ministério da Saúde (MS), que orientam o acompanhamento de 100% das famílias para identificação dos condicionantes sociais e de saúde. 
 
@@ -263,9 +441,10 @@ A VD fora do horário deverá ser registrada no tablet e na ficha de visita impr
 
 O município, quando disponível, fornece capas de chuva e guarda-chuva para que o profissional ACS consiga realizar as visitas em condições climáticas chuvosas não intensas. Para horários em que há exposição ao sol, deverá ser fornecido protetor solar e boné para a proteção dos mesmos para que essa condição climática não prejudique as VD. O supervisor deve avaliar o acompanhamento de famílias que residam em áreas que representem situações que possam vir a oferecer risco à segurança do ACS durante a VD, como por exemplo visita a usuários agressivos, residências conhecidas como pontos de tráfico de drogas, ambientes de prostituição, entre outros. Nestes casos, as visitas podem ser planejadas em duplas (com outro profissional da Equipe de Saúde).
 
-**3.2 PARÂMETROS PARA VISITA DOMICILIAR**
+#### **3.2 PARÂMETROS PARA VISITA DOMICILIAR**
 
-Atualmente a VD do ACS acontece por indivíduo, sendo assim, por período o ACS deverá visitar no mínimo 16 famílias dia, conseguindo contemplar no final do mês toda a sua área de abrangência. 
+
+Atualmente a VD do ACS acontece por indivíduo, sendo assim, por período o ACS deverá visitar no mínimo 16 famílias dia, conseguindo contemplar no final do mês toda a sua área de abrangência, as exceções deverão ser avaliadas pelo Enfermeiro supervisor considerando a justificativas plausíveis feitas pelo ACS.
 
 A média de tempo de uma visita domiciliar sugerida é de 15 minutos. O ACS deve destinar 130h/mês exclusivamente para visita domiciliar, e 30h/mês para atividades coletivas e outras atividades (reuniões, acolhimento, escovação, registros no sistema, conselho local de saúde entre outros) conforme portaria Nº 2.436/2017 (Brasil, 2017). 
 
@@ -275,7 +454,7 @@ Ainda que as microáreas possam atingir até 1350 pessoas, o número de pessoas 
 
 Às VD para cadastro/atualização e busca ativa permanecem mensal, assim como, controle de ambiente e vetores, egressos de internação, orientação/prevenção, que devem ser incluídos na rotina de visitas.
 
-**3.3 POSTURA NAS VISITAS DOMICILIARES**
+#### **3.3 POSTURA NAS VISITAS DOMICILIARES**
 
 ● Apresentar-se uniformizado e identificado. 
 
@@ -313,7 +492,7 @@ Se o tablet apresentar algum defeito, o profissional deve comunicar imediatament
 
 Todos os dias, no início da manhã e no final da tarde o ACS deverá realizar a sincronização do tablet com o banco de dados do Sistema Informatizado do município, para garantir todas as novas atualizações sobre a sua microárea e seus usuários. Essas atualizações podem mudar diariamente, portanto este profissional não pode deixar de sincronizar seu tablet.
 
-**3.5 ABORDAGEM FAMILIAR**
+#### **3.5 ABORDAGEM FAMILIAR**
 
 A família é o ponto de partida para o trabalho do ACS na comunidade e, por isso, é preciso identificar e compreender os formatos e a dinâmica das famílias da sua área de abrangência. 
 
@@ -373,7 +552,7 @@ O ACS deverá observar os integrantes e a história familiar e identificar situa
 
 O ACS deve perceber no contexto situações problemas, como: destino inadequado do lixo, ausência de tratamento de água, presença de vetores, cuidados com animais de estimação (vacinação e vermifugação) e de rua, higiene pessoal e domiciliar inadequada, desemprego, casos sociais. Assim como, acompanhar as famílias beneficiárias do bolsa família e referenciar os casos para a equipe.
 
-**3.7 ORIENTAÇÃO PARA O ACOMPANHAMENTO NA VISITA DOMICILIAR**
+#### **3.7 ORIENTAÇÃO PARA O ACOMPANHAMENTO NA VISITA DOMICILIAR**
 
 Segundo Dias (2014), a elaboração de um roteiro da VD auxilia o ACS a buscar as informações no momento certo, da forma correta, focando nos problemas identificados, os quais são discutidos nas reuniões com a Equipe de Saúde. Caso o usuário não esteja no domicílio, o ACS preenche o Formulário “Comunicado de Visita Domiciliar” e coloca na caixa de correspondência e ou pode der utilizado ferramentas digitais como WhatsApp para comunicar a família sobre a VD e planejamento de nova VD. 
 
@@ -381,7 +560,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ![Capturar](https://github.com/user-attachments/assets/4f33c6da-d7fa-4b53-b6c4-18e035324acd)
 
-**3.8 SAÚDE DA CRIANÇA**
+#### **3.8 SAÚDE DA CRIANÇA**
 
 ● Visitar o recém-nascido (RN) na primeira semana de vida (até o 7º dia de vida), verificar se tem registro de nascimento, teste do pezinho (a partir das 48 horas ao 5º dia de vida), amamentação, qualidade de sono, frequência de fezes e urina, se realizou a vacina da BCG e Hepatite B. Se observar qualquer alteração comunicar a Equipe; 
 
@@ -403,7 +582,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Orientar sobre medidas de prevenção de acidentes domésticos (venenos, produtos de limpeza, altura, choque, águas, queimaduras).
 
-**3.9 SAÚDE DO ADOLESCENTE**
+#### **3.9 SAÚDE DO ADOLESCENTE**
 
 ● Orientar sobre alimentação saudável e estimular a prática de atividade física;
 
@@ -427,7 +606,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Orientar cuidados referentes a prevenção de doenças endêmicas.
 
-**3.10 SAÚDE DA MULHER**
+#### **3.10 SAÚDE DA MULHER**
 
 ● Orientar sobre a necessidade do exame de citologia para mulheres de 25 a 64 anos e mamografia bianual para mulheres de 50 a 69 anos, conforme Protocolos vigentes; 
 
@@ -451,7 +630,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Observar sinais de alteração de comportamento (ansiedade, depressão, isolamento social) e notificar a Equipe.
 
-**3.11 GESTANTES E PUÉRPERA**
+#### **3.11 GESTANTES E PUÉRPERA**
 
 ● Acompanhar se as consultas de pré-natal estão sendo realizadas (público ou privado), por meio da conferência do Cartão da Gestante e verificação se os exames solicitados pela equipe foram realizados, caso não o ACS deverá comunicar a Equipe; 
 
@@ -485,11 +664,11 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Realizar VD à puérpera e ao seu recém-nascido (RN), preferencialmente até 72 horas após a alta hospitalar, com o objetivo de verificar condições gerais da mãe e do bebê. 
 
-● Orientar a puérperasobre a primeira consulta de puerpério; 
+● Orientar a puérpera sobre a primeira consulta de puerpério; 
 
 ● Verificar se a puérpera apresenta preocupações e relata dificuldades na amamentação, cicatrização cirúrgica, sinais de depressão, entre outros.
 
-**3.12 SAÚDE DO HOMEM**
+#### **3.12 SAÚDE DO HOMEM**
 
 ● Orientar quanto a disponibilidade de testagem rápida de IST’s na UBS; 
 
@@ -509,7 +688,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Orientar sobre o risco e prevenção do câncer de próstata e pênis.
 
-**3.13 SAÚDE DO IDOSO**
+#### **3.13 SAÚDE DO IDOSO**
 
 ● Orientar sobre medidas de prevenção de acidentes domésticos (desníveis, tapetes, banheiros com adaptação); 
 
@@ -525,7 +704,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Observar situações de violência e violação de direitos (maus tratos, negligência, abandono, uso indevido da renda, abuso sexual, violência doméstica), notificar a Equipe.
 
-**3.14 HIPERTENSÃO ARTERIAL E DIABETES MELLITUS**
+#### **3.14 HIPERTENSÃO ARTERIAL E DIABETES MELLITUS**
 
 ● Inserir condição de Hipertensão Arterial e Diabetes Mellitus no Cadastro Individual do Sistema informatizado do município; 
 
@@ -547,7 +726,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Verificar se o paciente está realizando controle pressórico ou glicêmico conforme estipulado pela Equipe.
 
-**3.15 SAÚDE MENTAL**
+#### **3.15 SAÚDE MENTAL**
 
 ● Estimular e desenvolver atividades e grupos terapêuticos que visam promover a saúde mental como atividade física; 
 
@@ -569,7 +748,7 @@ A seguir, segue uma proposta adaptada de Dias (2014), de roteiro de visita domic
 
 ● Convidar para participar dos grupos e outras atividades na UBS.
 
-**3.16 ACS E VACINAS**
+#### **3.16 ACS E VACINAS**
 
 O acompanhamento dos cartões de vacina é uma das atribuições fundamentais e prioritárias no trabalho do ACS, principalmente a verificação periódica da Caderneta de Saúde da Criança, desenvolvendo ações de prevenção de doenças e agravos e de promoção à saúde. 
 
@@ -577,7 +756,7 @@ As orientações sobre vacina que podem ser fornecidas durante as visitas domici
 
 O incentivo ao cumprimento do calendário vacinal e a busca ativa dos faltosos às vacinas estão entre as principais ações de saúde, diminuindo assim, doenças e mortes por causas infecciosas e preveníveis.
 
-**3.17 VIGILÂNCIA EM SAÚDE RELACIONADA À TUBERCULOSE**
+#### **3.17 VIGILÂNCIA EM SAÚDE RELACIONADA À TUBERCULOSE**
 
 A tuberculose é uma doença infectocontagiosa causada pelo bacilo Mycobacterium tuberculosis, acometendo principalmente os pulmões, mas pode afetar qualquer parte do corpo. A doença pode acometer qualquer indivíduo, contudo sua transmissão é favorecida em situações de maior vulnerabilidade social e na vigência de outras condições de saúde, tais como: desnutrição, alcoolismo, tabagismo, uso de drogas ilícitas, doenças psiquiátricas, diabetes, HIV/AIDS, doenças renais crônicas, câncer e outras. A tosse é uma das principais manifestações da doença, podendo ser acompanhada por febre baixa, sudorese noturna, emagrecimento, fraqueza e redução do apetite. Ações para o ACS emvigilância à tuberculose: 
 
@@ -595,7 +774,7 @@ A tuberculose é uma doença infectocontagiosa causada pelo bacilo Mycobacterium
 
 ● Sensibilizar os familiares e usuário quanto ao tratamento e demais ações conforme protocolos municipais.
 
-**3.18 VIGILÂNCIA EM SAÚDE RELACIONADA À HANSENÍASE**
+#### **3.18 VIGILÂNCIA EM SAÚDE RELACIONADA À HANSENÍASE**
 
 O agente etiológico da hanseníase é o Mycobacterium leprae, um bacilo que acomete principalmente a pele e os nervos periféricos. Locais com pouca aeração e pouca luminosidade são favoráveis à transmissão da doença. As principais características da doença são manchas na pele de cor clara, acastanhadas ou avermelhadas, em sua maioria, com alteração da sensibilidade. 
 
@@ -612,7 +791,7 @@ Para todo caso positivo de hanseníase, os contatos deverão ser examinados na U
 ● Realizar o TDO no domicílio do doente ou outro local combinado previamente, de acordo com o planejamento da equipe.
 
 
-**3.19 VIGILÂNCIA EM SAÚDE RELACIONADA ÀS ARBOVIROSES (DENGUE, CHIKUNGUNYA, ZIKA, FEBRE AMARELA, ETC) **
+#### **3.19 VIGILÂNCIA EM SAÚDE RELACIONADA ÀS ARBOVIROSES (DENGUE, CHIKUNGUNYA, ZIKA, FEBRE AMARELA, ETC)**
 
 O ACS e o ACE devem atuar de maneira conjunta no enfrentamento desses problemas na comunidade, identificando os pontos de conexão e as especificidades de atuação de cada um. Ações para o ACS emvigilânciaaarboviroses: 
 
@@ -630,7 +809,7 @@ O ACS e o ACE devem atuar de maneira conjunta no enfrentamento desses problemas 
 
 ● Realizar o monitoramento dos pacientes com histórico de notificação de dengue, conforme protocolo e fluxos estabelecidos no município.
 
-**3.20 MOTIVOS DA VISITA DOMICILIAR DO ACS**
+#### **3.20 MOTIVOS DA VISITA DOMICILIAR DO ACS**
 
 a. Cadastramento/atualização: Quando o motivo da visita for cadastramento de um indivíduo (utilizar o CNS deste indivíduo na coluna correspondente), cadastramento de um domicílio (utilizar o CNS do responsável familiar na coluna correspondente) ou atualização destes cadastros, procedendo da mesma forma quanto ao CNS. 
 
@@ -644,7 +823,7 @@ e. Egresso de internação: Acompanhamento de usuário egresso de internação. 
 
 h. Orientação/Prevenção: realização de orientações: relacionadas aos problemas de saúde/situações apresentadas pelo indivíduo ou para prevenção de agravos. Utilizar CNS de quemsofre a ação. i. Outros: outras ações que não constam nas descrições acima. Utilizar CNS de quem sofre a ação.
 
-**3.21 DESFECHO DA VISITA DOMICILIAR**
+#### **3.21 DESFECHO DA VISITA DOMICILIAR**
 
 a) Visita realizada: visita realizada com sucesso ao domicílio, e em particular ao usuário procurado. 
 
@@ -654,7 +833,7 @@ c) Ausente: usuário procurado estava ausente ou não foi possível contatá-lo.
 
 d) Visita Compartilhada com outro Profissional: campo destinado para o preenchimento nos casos em que o ACS realizar a visita com outros profissionais, exceto com outro ACS. É uma visita multiprofissional em que o ACS dever realizar orientações em saúde conforme a rotina do seu trabalho.
 
-**4 EQUIPAMENTOS DE TRABALHO**
+### **4 EQUIPAMENTOS DE TRABALHO**
 
 Os equipamentos a seguir devem ser solicitados pelo gerente da UBS e ou coordenador da unidade: 
 
@@ -696,21 +875,21 @@ Equipamentos que recebem quando são admitidos (KIT), sendo a substituição fei
 
 Por ocasião do desligamento: O ACS deverá devolver seus equipamentos do Kit do ACS: uniforme, bolsa, guarda-chuva, capa-de-chuva, prancheta, impressos (caderneta, caderno, prancheta, fichas) e colete. Caso não aconteça em 30 dias, cabe ao enfermeiro tomar as devidas providências, conforme modelo do Termo de Devolução (Apêndice IV).
 
-**4.1 EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL**
+#### **4.1 EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL**
 
 ● O enfermeiro e/ou gerente da unidade deve solicitar ao almoxarifado: Protetor solar e repelente. 
 
 ● Sapato fechado solicitado pelo coordenador dos ACS.
 
-**5 ORIENTAÇÕES PARA PREENCHIMENTO DO INSTRUMENTO ACOMPANHAMENTO MENSAL DAS ACS**
+### **5 ORIENTAÇÕES PARA PREENCHIMENTO DO INSTRUMENTO ACOMPANHAMENTO MENSAL DAS ACS**
 
-**5.1 NÚMERO DE DOMICÍLIOS OCUPADOS:**
+#### **5.1 NÚMERO DE DOMICÍLIOS OCUPADOS:**
 
 Domicílio ocupado é aquele onde moram pessoas e que devem ser cadastrados pelo ACS da microárea. 
 
 Observação: Domicílio designa o “local de moradia estruturalmente separado e independente, constituído por um ou mais cômodos”. A separação fica caracterizada quando o local de moradia é limitado por paredes (muros ou cercas, entre outros) e coberto por um teto que permita que seus moradores se isolem e cujos residentes arcam com parte ou todas as suas despesas de alimentação ou moradia. (Brasil, 2003).
 
-**5.2 NÚMERO DE FAMÍLIAS VISITADAS**
+#### **5.2 NÚMERO DE FAMÍLIAS VISITADAS**
 
 ● Famílias visitadas são aquelas acompanhadas pelo ACS, em um determinado período (uma VD por mês para cada indivíduo). 
 
@@ -718,19 +897,34 @@ Observação: Domicílio designa o “local de moradia estruturalmente separado 
 
 ● As ACS devem preencher rigorosamente todos os campos da planilha de assinaturas.
 
-**5.3 COBERTURA (%) DE FAMÍLIAS VISITADAS**
+● A planilha deverá ser assinada, preferencialmente, pelo responsável pelo domicílio e/ou por outro componente familiar, considerando as características e a dinâmica de cada domicílio. Excepcionalmente, poderão ser consideradas válidas as assinaturas de componentes familiares com 16 anos ou mais, desde que pertencentes ao domicílio e aptos a confirmar a realização da visita e as informações registradas.
 
-**5.3.1 Meta de Acompanhamento pelas Equipes de Saúde da Família**
+#### **5.3 COBERTURA (%) DE FAMÍLIAS VISITADAS**
 
-● Estabelece-se como meta o acompanhamento de todas as famílias cadastradas, com visitas realizadas no período de 1 (um) mês, respeitando os critérios estabelecidos na Escala de Priorização de Visitas Domiciliares de Savassi. O mínimo aceitável de cobertura é de 85% dos domicílios, conforme recomendação do Ministério da Saúde, que orienta a realização de, no mínimo, uma visita mensal a cada domicílio da área de atuação do ACS, com variações conforme o estado de saúde de seus moradores (Brasil, 2001). 
+##### **5.3.1 Meta de Acompanhamento pelas Equipes de Saúde da Família**
 
-● Nos casos em que o ACS estiver com restrição de suas atividades laborais, conforme parecer do médico do trabalho e da Comissão Permanente da Equipe Multiprofissional em Saúde Ocupacional, a meta de VD será avaliada conjuntamente por essa comissão e pela coordenação dos ACS. 
+Estabelece-se como meta o acompanhamento de todas as famílias cadastradas, por meio da realização de, no mínimo, uma visita domiciliar mensal por família. Considera-se como parâmetro mínimo aceitável a cobertura de 85% dos domicílios cadastrados ou, alternativamente, no mínimo 16 visitas domiciliares diárias. Quando a meta mensal de cobertura não for atingida, esse parâmetro poderá ser utilizado pelo supervisor como referência para a avaliação mensal do desempenho do Agente Comunitário de Saúde (ACS).
 
-● Caso a microárea ultrapasse o número preconizado de 750 pessoas por ACS, o agente deverá, até que ocorra nova territorialização, realizar visitas a toda a área em meses alternados, de forma a garantir o acompanhamento contínuo da população. 
+O Ministério da Saúde orienta que seja realizada, no mínimo, uma visita domiciliar mensal a cada família da área de atuação do ACS, ressalvadas as situações em que a frequência das visitas deva ser ajustada conforme as necessidades de saúde dos indivíduos, famílias e da comunidade, priorizando os casos que demandem acompanhamento mais intensivo (Brasil, 2001), e que nenhum domicílio fique sem visita por mais de 90 dias. 
 
-● Os ACS que não atingirem a produção mínima mensal, sem justificativa formal (atestados ou período de férias), estarão sujeitos a medidas orientativas a serem realizadas pelo enfermeiro na presença do gerente da unidade (Apêndice V). Após três medidas orientativas registradas, o ACS será encaminhado para medidas administrativas cabíveis.
+Caso a microárea ultrapasse o número preconizado de 750 pessoas por ACS, o agente deverá, até que ocorra nova territorialização, realizar visitas a toda a área em meses alternados, de forma a garantir o acompanhamento contínuo da população. 
 
-**5.4 NÚMERO DE ATIVIDADES EDUCATIVAS DESENVOLVIDAS NA ÁREA DE ABRANGÊNCIA DA UBS**
+O Agente Comunitário de Saúde (ACS) que não atingir a produção mínima mensal estabelecida, sem justificativa formal devidamente comprovada, tais como atestados médicos e/ou outros afastamentos previstos em legislação, período de férias ou participação em atividades e ações institucionais previamente solicitadas e justificadas pelo Enfermeiro Supervisor e/ou Gerente da Unidade, deverá receber medida orientativa, a ser aplicada pelo Enfermeiro, na presença do Gerente da Unidade ou outra testemunha, conforme modelo estabelecido no Apêndice VI deste protocolo.
+
+Quando houver três (3) medidas orientativas formalizadas por baixa produtividade, de forma cumulativa, independentemente do período avaliado, ou forem identificadas outras inconformidades relacionadas aos processos de trabalho, o caso deverá ser encaminhado à gestão municipal para avaliação e adoção das medidas administrativas cabíveis. 
+
+Também deverá ser realizado o encaminhamento para avaliação da gestão municipal quando o ACS receber uma (1) medida orientativa formal, caso a ocorrência se enquadre em uma das hipóteses previstas no art. 10 da Lei Federal nº 11.350/2006, especialmente:
+
+I – prática de falta grave, dentre as enumeradas no art. 482 da Consolidação das Leis do Trabalho – CLT;
+
+II – acumulação ilegal de cargos, empregos ou funções públicas;
+
+IV – insuficiência de desempenho, apurada em procedimento que assegure, no mínimo, recurso hierárquico dotado de efeito suspensivo, a ser apreciado no prazo de trinta dias, bem como o prévio conhecimento dos padrões mínimos exigidos para a continuidade da relação de emprego, estabelecidos de acordo com as peculiaridades das atividades exercidas.
+
+As medidas orientativas terão caráter educativo, preventivo e de acompanhamento do processo de trabalho, devendo ser registradas e consideradas nas avaliações subsequentes do profissional, nos casos elencados acima, deverá ser encaminhada a gestão da Secretaria Municipal de Saúde para avaliação.
+Parágrafo único. No caso do Agente Comunitário de Saúde, o contrato também poderá ser rescindido unilateralmente nas hipóteses previstas na Lei Federal nº 11.350/2006, incluindo o não atendimento ao requisito previsto no inciso I do art. 6º e a apresentação de declaração falsa de residência.
+
+#### **5.4 NÚMERO DE ATIVIDADES EDUCATIVAS DESENVOLVIDAS NA ÁREA DE ABRANGÊNCIA DA UBS**
 
 ● Considerar atividade educativa como: sala de espera, escovação bucal nas escolas, grupos, palestras, oficinas, teatro. Estas atividades deverão ter mais de dez participantes por um período superior a trinta minutos. Grupos de agravos da UBS (gestante, puericultura, HAS, DM, saúde integral) são de responsabilidade dos profissionais de nível superior e ou técnicos, nos quais os ACS poderão assumir, eventualmente, alguma atividade, além de promover a organização do ambiente (logística). 
 
@@ -739,7 +933,7 @@ Observação: Domicílio designa o “local de moradia estruturalmente separado 
 ● Cada ACS deverá realizar, minimamente, realizar uma atividade educativa mensal na UBS ou na área de abrangência da equipe, podendo ser realizada em
 parceria com outro ACS ou individualmente, sempre sem prejudicar sua meta mensal de visitas domiciliares.
 
-**5.5 NÚMEROS DE REUNIÕES QUE PARTICIPOU NA COMUNIDADE NA ÁREA DE ABRANGÊNCIA DA UBS (CONSELHO LOCAL DE SAÚDE E ASSOCIAÇÃO DE MORADORES)**
+#### **5.5 NÚMEROS DE REUNIÕES QUE PARTICIPOU NA COMUNIDADE NA ÁREA DE ABRANGÊNCIA DA UBS (CONSELHO LOCAL DE SAÚDE E ASSOCIAÇÃO DE MORADORES)**
 
 ● Considerando que o ACS é morador, e deve estimular a participação dos usuários nas reuniões comunitárias, ele deverá participar das reuniões do conselho local de saúde, em forma de rodízio, a fim de que todos participem.
 
@@ -752,14 +946,14 @@ parceria com outro ACS ou individualmente, sempre sem prejudicar sua meta mensal
 ● Os participantes das reuniões deverão manter os celulares desligados (salvo justificativas). Evitar entradas e saídas que atrapalhem o andamento da
 reunião e conversas paralelas.
 
-**5.6 ATUALIZAÇÃO DO MAPA INTELIGENTE**
+#### **5.6 ATUALIZAÇÃO DO MAPA INTELIGENTE**
 ● Deverá ser atualizado concomitantemente com as alterações que ocorrem na microárea.
 
 ● As ACS são responsáveis pela confecção e atualização do mapa inteligente.
 
 ● A enfermeira deverá comparar os dados do mapa inteligente com o sistema de informação.
 
-**5.7 PLANILHA DE ASSINATURA DAS VISITAS DOMICILIARES**
+#### **5.7 PLANILHA DE ASSINATURA DAS VISITAS DOMICILIARES**
 
 ● Os ACS deverão planejar previamente as visitas e imprimir a planilha de assinaturas, sinalizando aquelas que se tratarem de revisitadas.
 
@@ -777,27 +971,41 @@ base na própria assinatura.
 
 ● O enfermeiro da UBS deverá analisar mensalmente as assinaturas dos usuários, identificando inconsistências e garantindo a fidedignidade dos registros.
 
-**5.8 MAPAS DE PRODUÇÃO DAS ATIVIDADES EDUCATIVAS**
+#### **5.8 MAPAS DE PRODUÇÃO DAS ATIVIDADES EDUCATIVAS**
 
 O ACS deverá registrar as atividades educativas no sistema de informação (Unidade Saúde => Atividade Grupo). Cada atividade educativa deve ser registrada
 no sistema logo após a realização da mesma.
 
-**5.9 PLANILHA DO ACOLHIMENTO**
+#### **5.9 ACOLHIMENTO**
 
-● Nas unidades onde tiver o ACS no pré-acolhimento, seguir as seguintes regras:
+De acordo com a Política Nacional de Atenção Básica, Portaria nº 2.436, de 21 de setembro de 2017, e Nota técnica Municipal nº 04/2026 (acolhimento na APS), o acolhimento constitui uma diretriz fundamental da Atenção Básica e deve ser realizado por todos os profissionais que compõem as equipes das UBS, incluindo os ACS (Brasil, 2017).  O acolhimento é entendido como uma postura ética e técnica de escuta qualificada, responsabilização e resolutividade, que visa garantir acesso oportuno, atendimento humanizado e continuidade do cuidado. Deve ocorrer em todos os pontos de contato do usuário com o serviço, desde a entrada na UBS até o atendimento clínico, articulando-se com o trabalho em equipe e com os processos de gestão da clínica e do cuidado.
 
-● Os ACSs escalados para preencher a planilha de acolhimento deverão comparecer à UBS no horário definido pela equipe.
+Na PNAB (2017), o acolhimento é destacado como parte essencial da organização do processo de trabalho das equipes, orientando o acesso universal e a equidade, além de favorecer a vinculação dos usuários e famílias com a UBS e o fortalecimento das relações entre profissionais e comunidade. Assim, todos os trabalhadores da Atenção Primária, de acordo com suas atribuições, devem participar ativamente do acolhimento, contribuindo para a escuta das demandas, identificação de situações de risco e encaminhamento adequado dentro da rede de atenção à saúde. Na atenção primária em Araquari, pelas características locais e alta demanda principalmente de cadastros novos, as Unidades de Saúde em que houver a opção do Agente Comunitário de Saúde (ACS) atuando nesta atribuição, deverão observar as seguintes recomendações: Os ACSs na escala do acolhimento deverão comparecer à UBS no horário definido pela equipe, caso o ACS necessite ausentar-se no dia escalado para o acolhimento, deverá providenciar com os colegas alguém para substituí-lo e avisar o enfermeiro/gerente. Recomenda-se que para esta atribuição na unidade, não ultrapasse 2 períodos semanais (32h/mensais), casos especiais, serão analisados pelo enfermeiro/gerente e coordenação dos ACS.
 
-● Caso o ACS necessite ausentar-se no dia escalado para o acolhimento, deverá providenciar com as colegas alguém para substituí-lo e avisar o enfermeiro.
+O ACS deverá registrar na planilha de produção diária, período que ficou no acolhimento, o enfermeiro e/ou gerente deverá realizar validação no fechamento mensal da produção, limitando-se as atribuições abaixo relacionadas: 
 
-● O acolhimento na unidade não poderá ultrapassar 30 h/mês juntamente com atividades coletivas e outras atividades, exceto com autorização do enfermeiro
-ou gerente da unidade.
+Realizar/atualizar o cadastro dos usuários que procuram a Unidade de Saúde, comunicando posteriormente o ACS responsável pela microárea, sobre a inclusão de novo morador em seu território;
 
-● Ao final do mês o gerente da unidade deverá encaminhar a escala de atividades mensais junto com a produção mensal dos ACS.
+Acolher a demanda do usuário, identificando sua necessidade e direcionando-o ao setor correspondente, tais como: farmácia para retirada de medicamentos, recepção para demandas administrativas, sala de vacinação, sala de curativos, entre outros, efetuando os devidos encaminhamentos e registros no sistema quando aplicável;
 
-**5.10 MANUTENÇÃO DOS CADASTROS DOS USUÁRIOS E RESIDÊNCIAS**
+Contribuir com a confirmação no sistema os agendamentos de consultas médicas, odontológicas e de enfermagem, orientando o usuário quanto ao horário do atendimento, local de espera e tempo estimado de atendimento;
 
-**5.10.1 Exemplos: 1ª Situação - “Dona Maria engravidou”**
+Direcionar conforme fluxo estabelecido pela unidade os usuários para acolhimento da demanda espontânea, e ou agendamentos para consultas programadas;
+Orientar os usuários sobre o fluxo de atendimento da Unidade de Saúde no respectivo dia;
+
+Auxiliar e/ou direcionar os usuários nas demandas relacionadas ao acesso aos serviços de teleatendimento disponibilizados pela rede de saúde;
+
+Emitir comprovante de atualização vacinal por meio do sistema, quando solicitado pelo usuário e conforme o Calendário Nacional de Vacinação do Ministério da Saúde. Em caso de dúvidas e/ou insegurança quanto ao esquema vacinal, encaminhar o usuário ao vacinador/ e ou outro profissional técnico para avaliação e continuidade do atendimento;
+
+Prestar orientações aos usuários, esclarecendo dúvidas e desenvolvendo/contribuindo com ações de educação em saúde, prevenção de doenças e promoção da saúde, inclusive em salas de espera;
+
+Colaborar na comunicação aos usuários sobre consultas, exames e agendamentos, especialmente quando não houver telefone atualizado no cadastro ou quando necessário, para garantir o acesso ao atendimento, em observância ao princípio da equidade do Sistema Único de Saúde (SUS);
+
+Apoiar as demandas da Unidade de Saúde durante sua atuação no pré-acolhimento, contribuindo para a organização do fluxo de atendimento, qualificação do acesso, acolhimento dos usuários e oferta de informações necessárias ao adequado funcionamento dos serviços.
+
+#### **5.10 MANUTENÇÃO DOS CADASTROS DOS USUÁRIOS E RESIDÊNCIAS**
+
+##### **5.10.1 Exemplos: 1ª Situação - “Dona Maria engravidou”**
 
 ● Diante de qualquer suspeita de gravidez a ACS deverá informar a enfermeira para o mesmo realizar investigação e registrar a informação no prontuário.
 
@@ -807,7 +1015,7 @@ ou gerente da unidade.
 
 ● Realizar as orientações específicas para a gestante. O ACS deverá programar VD semanais próximas a data provável do parto (DPP).
 
-**5.10.2 Exemplos: 2ª Situação - “Pedrinho, filho de Dona Maria nasceu”**
+##### **5.10.2 Exemplos: 2ª Situação - “Pedrinho, filho de Dona Maria nasceu”**
 
 ● Assim que o bebê nascer, a ACS deverá solicitar a certidão de nascimento para realizar o cadastro de usuário SUS;
 
@@ -822,7 +1030,7 @@ registro civil de nascimento para garantir o acesso aos direitos de cidadania.
 
 ● Persistindo a recusa ou omissão por parte da família, o caso poderá ser encaminhado ao Conselho Tutelar.
 
-**5.10.3 Exemplos: 3ª Situação - “Pedrinho, filho de Dona Maria nasceu”**
+##### **5.10.3 Exemplos: 3ª Situação - “Pedrinho, filho de Dona Maria nasceu”**
 
 ● O avô do Pedrinho internou por complicações da Hipertensão Arterial Sistêmica e Diabetes Mellitus, evoluindo para óbito."
 
@@ -837,9 +1045,9 @@ Em caso de óbito, a ACS deve:
 
 **Observação**: Considera-se **internação** quando a pessoa permanece hospitalizada por **mais de 24 horas**.
 
-**6 SUPERVISÃO DO TRABALHO DOS ACS**
+### **6 SUPERVISÃO DO TRABALHO DOS ACS**
 
-**6.1 ATRIBUIÇÕES DO ENFERMEIRO DA UBS DE ACORDO COM A PNAB Nº 2.436, DE 21 DE SETEMBRO DE 2017 (BRASIL, 2017)**
+#### **6.1 ATRIBUIÇÕES DO ENFERMEIRO DA UBS DE ACORDO COM A PNAB Nº 2.436, DE 21 DE SETEMBRO DE 2017 (BRASIL, 2017)**
 
 I. Realizar atenção à saúde aos indivíduos e famílias vinculadas às equipes e, quando indicado ou necessário, no domicílio e/ou nos demais espaços comunitários (escolas, associações entre outras), em todos os ciclos de vida;
 
@@ -864,7 +1072,7 @@ IX. Exercer outras atribuições conforme legislação profissional, e que sejam
 X. O enfermeiro além das atribuições de atenção à saúde e de gestão, comuns a qualquer enfermeiro da atenção básica descritas nesta portaria, a
 atribuição de planejar, coordenar e avaliar as ações desenvolvidas pelos ACS, comum aos enfermeiros da estratégia de saúde da família, e deve ainda facilitar a relação entre os profissionais da Unidade Básica de Saúde e os ACS contribuindo para a organização da atenção à saúde, qualificação do acesso, acolhimento, vínculo, longitudinalidade do cuidado e orientação da atuação da equipe da UBS em função das prioridades definidas equanimente conforme critérios de necessidade de saúde, vulnerabilidade, risco, entre outros.
 
-**6.2 RESPONSABILIDADE DO ENFERMEIRO**
+#### **6.2 RESPONSABILIDADE DO ENFERMEIRO**
 
 I. Realizar o fechamento do mapa de visita domiciliar com as ACSs e posteriormente apresentar em reunião de equipe os dados relevantes, discutir
 encaminhamentos com a equipe e inclusões no Planejamento Local.
@@ -882,7 +1090,7 @@ VI. Monitorar mensalmente e avaliar o desempenho dos ACS. Considerar que a avali
 **Observação**: Quando o enfermeiro estiver planejando ou monitorando ações
 dos ACS deverá registrar esta produção também na ficha de atividade coletiva do programa próprio instalado pela gestão, já que utilizará muito tempo.
 
-**6.3 COMO PROCEDER A SUPERVISÃO DO ACS PELO SUPERVISOR**
+#### **6.3 COMO PROCEDER A SUPERVISÃO DO ACS PELO SUPERVISOR**
 
 A supervisão é considerada como algo inseparável de qualquer processo de trabalho realizado coletivamente, no qual estão presentes diferentes  profissionais, com distintas formações e qualidade de atendimento, podem e devem servir de reforço e estímulo às diversas atividades, entre elas o planejamento, a organização interna dos serviços e a qualificação profissional. 
 
@@ -930,39 +1138,20 @@ importante atividade de supervisão do trabalho do ACS, existem aspectos a serem
 Com isso, a organização dos instrumentos de trabalho do ACS, orientada pela supervisão, é fundamental para identificar dificuldades no acompanhamento das
 famílias, contribuindo para o planejamento e as intervenções da gestão em saúde. O não cumprimento dos parâmetros da avaliação qualitativa deverá ser analisado, e, em caso de recorrência, deverão ser adotadas as medidas administrativas cabíveis.
 
-**LISTA DE ABREVIATURAS E SIGLA**
+#### 6.4 fluxo E PRAZO de encaminhamento da produção mensal
 
-AB Atenção Básica 
+A supervisão mensal das atividades do Agente Comunitário de Saúde (ACS) deverá ser realizada, obrigatoriamente, até o 8º (quinto) dia útil de cada mês. Após a conferência e validação das informações, o Enfermeiro(a) Supervisor(a) deverá encaminhar a documentação ao setor de Atenção Primária à Saúde (APS) da Secretaria Municipal de Saúde, aos cuidados da Coordenação dos Agentes Comunitários de Saúde. Se houver atrasos, e /ou impossibilidade da entrega em tempo hábil, deverá ser informada imediatamente a coordenação dos ACSs com a devida justificativa. Durante o período avaliativo, no caso de afastamento do supervisor (férias, licença prêmio, tratamento de saúde) poderá o gerente da unidade realizar o fechamento, bem como envio dos documentos para APS. Na ausência destes profissionais, os agentes comunitários deverão ser orientados a enviar diretamente à coordenação dos ACSs as informações necessárias.
+Deverão ser encaminhados os seguintes documentos:
 
-ACE Agente de Combate a Endemias 
+Planilha de supervisão mensal (Apêndice IX), devidamente preenchida, revisada ao longo do mês de trabalho e assinada pelo ACS e pelo Enfermeiro(a) Supervisor(a);
 
-ACS Agente Comunitário de Saúde 
+Resumo da produção Realizada no mês, extraído do sistema, por meio do relatório de Visita Domiciliar – ACS.
 
-APS Atenção Primária à Saúde 
+Avaliação qualitativa deverá ser enviada mensalmente somente nos casos do ACS receber conceito regular e ou insatisfatório nos quesitos avaliados, com a devida justificativa do supervisor(a) e/ou medida orientativa.
 
-CLT Consolidação das Leis do Trabalho 
+Compete ao Enfermeiro(a) Supervisor(a)/ou gerente verificar a consistência das informações registradas, assegurar que a documentação esteja completa e assinada, bem como cumprir o prazo estabelecido para envio à Coordenação dos Agentes Comunitários de Saúde.
 
-CNES Cadastro Nacional de Estabelecimentos de Saúde 
-
-ESF Equipes de Saúde da Família 
-
-IRA Infecção Respiratória Aguda 
-
-IST’s Infecções Sexualmente Transmissíveis 
-
-MS Ministério da Saúde 
-
-PNAB Política Nacional de Atenção Básica 
-
-RAS Rede de Atenção à Saúde 
-
-RN Recém-Nascido 
-
-SMS Secretaria Municipal de Saúde 
-
-SUS Sistema Único de Saúde 
-
-UBS Unidades Básicas de Saúde VD Visitas Domiciliares
+Observação: Nos casos em que o ACS estiver de férias, e/ou com afastamento para tratamento de saúde, deverá ser enviada os documentos da mesma forma, estará dispensado de encaminhar somente se o período de férias e/ou afastamento compreender o mês inteiro, sem nenhum dia útil trabalhado, da mesma forma o supervisor deverá enviar esta informação a coordenação.
 
 **REFERÊNCIAS**
 
