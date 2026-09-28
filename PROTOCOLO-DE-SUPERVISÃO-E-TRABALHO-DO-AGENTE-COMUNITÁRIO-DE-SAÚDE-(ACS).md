@@ -391,7 +391,7 @@ A assiduidade, frequência e pontualidade: refere-se ao cumprimento, sem faltas 
 
 - Até 3 (três) dias consecutivos, em virtude de casamento; 
 
-- Por 5 (cinco) dias, e[m caso de nascimento de filho, no decorr](http://www.guiatrabalhista.com.br/guia/anotacoes_desabonadoras.htm)er da primeira semana; 
+- Por 5 (cinco) dias, e[m caso de nascimento de filho, no decorrer da primeira semana; 
 
 - Pelo período de 120 (cento e vinte) dias de licença-maternidade (Art. 137 da lei Complementar nº 117/2011 - estende-se o disposto nos artigos 135 a 136 aos parturientes ou adotantes vinculadas ao Regime geral de Previdência Social para 180 dias o período de licença maternidade.
 
