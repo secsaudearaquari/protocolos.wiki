@@ -1,4 +1,4 @@
-**INSTRUÇÃO NORMATIVA N°1/2026**
+**INSTRUÇÃO NORMATIVA N° 1/2026**
 
 Aprovada em Câmara Técnica em 20/02/2026
 
