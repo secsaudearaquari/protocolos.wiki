@@ -1279,4 +1279,4 @@ Araquari, 2025
 <b>Diretor de Atenção Básica</b>: Igor Daniel Mello dos Santos<br/>
 <b>Enfermeira Coordenadora do PACS</b>: Carolina Otto
 
-Download: https://github.com/user-attachments/files/20927165/PROTOCOLO.DE.SUPERVISAO.E.TRABALHO.DO.AGENTE.COMUNITARIO.DE.SAUDE.ACS.pdf
+Download: [PROTOCOLO DE SUPERVISAO E TRABALHO DO AGENTE COMUNITARIO DE SAUDE ACS.pdf](https://github.com/user-attachments/files/35095182/PROTOCOLO.DE.SUPERVISAO.E.TRABALHO.DO.AGENTE.COMUNITARIO.DE.SAUDE.ACS.pdf)
