@@ -1183,8 +1183,4 @@ Dermatologia, Rio de Janeiro, v. 92, n. 5, p. 606-620, 2017.
 
 BENNETT, J. E. Agentes antifúngicos. In: GILMAN, A. G.; GOODMAN, A. G. (ed.). Goodman & Gilman: As Bases Farmacológicas da Terapêutica. 10. ed. Rio de Janeiro: Guanabara-Koogan, 2001. p. 977-997.
 
-## 11. ANEXOS
-
-ANEXO I - FICHA DE NOTIFICAÇÃO/INVESTIGAÇÃO INDIVIDUAL (GODATA).
-
 [PROTOCOLO MUNICIPAL - ESPOROTRICOSE HUMANA](https://github.com/user-attachments/files/35524987/PROTOCOLO.MUNICIPAL.-.ESPOROTRICOSE.HUMANA.pdf)
