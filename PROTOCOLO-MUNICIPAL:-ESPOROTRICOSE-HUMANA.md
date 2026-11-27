@@ -36,7 +36,6 @@ Data de Aprovação em Câmara Técnica: 21/08/2026
 - [8. DESCRIÇÃO DAS ATIVIDADES](#8-descrição-das-atividades)
 - [9. PROTOCOLO DE ATENDIMENTO CLÍNICO NA SUSPEITA DE ESPOROTRICOSE](#9-protocolo-de-atendimento-clínico-na-suspeita-de-esporotricose)
 - [10. REFERÊNCIAS BIBLIOGRÁFICAS](#10-referências-bibliográficas)
-- [11. ANEXOS](#11-anexos)
 
 ## 1. INTRODUÇÃO
 
