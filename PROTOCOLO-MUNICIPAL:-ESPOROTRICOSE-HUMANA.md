@@ -1187,9 +1187,4 @@ BENNETT, J. E. Agentes antifúngicos. In: GILMAN, A. G.; GOODMAN, A. G. (ed.). G
 
 ANEXO I - FICHA DE NOTIFICAÇÃO/INVESTIGAÇÃO INDIVIDUAL (GODATA).
 
-[Download PDF](https://github.com/user-attachments/files/22749038/ficha.godata.-.esporotricose.humana.1.1.pdf)
-
-***
-
-Download: 
-[PROTOCOLO MUNICIPAL - ESPOROTRICOSE HUMANA.pdf](https://github.com/user-attachments/files/35105861/PROTOCOLO.MUNICIPAL.-.ESPOROTRICOSE.HUMANA.pdf)
+[PROTOCOLO MUNICIPAL - ESPOROTRICOSE HUMANA](https://github.com/user-attachments/files/35524987/PROTOCOLO.MUNICIPAL.-.ESPOROTRICOSE.HUMANA.pdf)
